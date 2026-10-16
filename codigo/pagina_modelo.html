@@ -1,0 +1,529 @@
+<title>Actas da Constituinte de 1999</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+:root{
+  --ground:#F1F2EF; --surface:#FFFFFF; --surface-2:#FAFBF9;
+  --ink:#16181A; --ink-2:#3E4442; --muted:#666C68;
+  --rule:#D7DAD4; --rule-strong:#B8BDB6;
+  --accent:#2C5C4F; --accent-ink:#1F4238; --accent-soft:#E3EDE8;
+  --neg:#8C3A26; --neg-soft:#F6E7E1;
+  --focus:#2C5C4F; --on-accent:#FFFFFF;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#141714; --surface:#1C201D; --surface-2:#222622;
+    --ink:#E8EAE5; --ink-2:#C3C8C1; --muted:#949B94;
+    --rule:#2F3531; --rule-strong:#454C47;
+    --accent:#79C4AA; --accent-ink:#A8DCC8; --accent-soft:#1F332C;
+    --neg:#DE8E74; --neg-soft:#38241D;
+    --focus:#79C4AA; --on-accent:#0E2019;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#141714; --surface:#1C201D; --surface-2:#222622;
+  --ink:#E8EAE5; --ink-2:#C3C8C1; --muted:#949B94;
+  --rule:#2F3531; --rule-strong:#454C47;
+  --accent:#79C4AA; --accent-ink:#A8DCC8; --accent-soft:#1F332C;
+  --neg:#DE8E74; --neg-soft:#38241D;
+  --focus:#79C4AA; --on-accent:#0E2019;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink);
+  font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  font-size:16px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Newsreader,Georgia,"Times New Roman",serif;font-weight:600;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---- cabeçalho ---- */
+header.top{border-bottom:1px solid var(--rule);background:var(--surface)}
+header.top .wrap{padding-top:56px;padding-bottom:40px;display:flex;flex-direction:column;gap:20px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.12;letter-spacing:-.01em}
+.dek{max-width:64ch;color:var(--ink-2);font-size:17px}
+.chapeu{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:13px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px}
+
+/* ---- navegação ---- */
+nav.sticky{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--ground) 88%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav.sticky .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:6px}
+nav.sticky a{white-space:nowrap;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;
+  padding:7px 11px;border-radius:3px}
+nav.sticky a:hover{color:var(--ink);background:var(--surface)}
+
+section{padding:52px 0;border-bottom:1px solid var(--rule)}
+.sechead{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.secnum{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent);font-weight:500;padding-top:4px}
+h2{font-size:clamp(22px,3vw,29px);line-height:1.2}
+.lede{max-width:66ch;color:var(--ink-2);margin-top:10px}
+h3{font-size:17px;margin-top:30px;margin-bottom:8px}
+
+/* ---- tiles ---- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  border:1px solid var(--rule);border-width:1px 0 0 1px;margin-top:26px}
+.tile{background:var(--surface);padding:16px 18px;border:1px solid var(--rule);border-width:0 1px 1px 0}
+.tile .v{font-family:"IBM Plex Mono",monospace;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.1}
+.tile .k{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.35}
+
+/* ---- tabelas ---- */
+.scroll{overflow-x:auto;border:1px solid var(--rule);background:var(--surface);margin-top:22px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{background:var(--surface-2);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);font-weight:600;white-space:nowrap;position:sticky;top:0}
+tbody tr:last-child td{border-bottom:none}
+#t-cod thead th{text-transform:none;letter-spacing:0;font-size:12.5px}
+#t-buscas{min-width:1180px}
+#t-buscas td:nth-child(4){min-width:190px}
+#t-buscas td:nth-child(3){min-width:230px}
+#t-vols{min-width:760px}
+section{scroll-margin-top:52px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono",monospace}
+.sub{color:var(--muted);font-size:12.5px;line-height:1.45}
+
+/* ---- calculadora ---- */
+input.score{width:52px;font-family:"IBM Plex Mono",monospace;font-size:14px;text-align:right;
+  padding:4px 6px;border:1px solid var(--rule-strong);background:var(--surface-2);color:var(--ink);border-radius:2px}
+input.score:hover{border-color:var(--accent)}
+.li{font-family:"IBM Plex Mono",monospace;font-weight:500}
+.li.pos{color:var(--accent-ink)} .li.neg{color:var(--neg)}
+.badge{display:inline-block;font-size:11px;padding:2px 7px;border-radius:2px;white-space:nowrap}
+.badge.doc{background:var(--accent-soft);color:var(--accent-ink)}
+.badge.sil{background:var(--neg-soft);color:var(--neg)}
+.agg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  border:1px solid var(--rule);border-width:1px 0 0 1px;margin-top:22px}
+.agg .cell{background:var(--surface);padding:15px 17px;border:1px solid var(--rule);border-width:0 1px 1px 0}
+.agg .cell.principal{background:var(--accent-soft)}
+.agg .val{font-family:"IBM Plex Mono",monospace;font-size:23px;font-variant-numeric:tabular-nums}
+.agg .lbl{font-size:12px;color:var(--muted);margin-top:5px;line-height:1.4}
+.row-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+button{font-family:inherit;font-size:13px;font-weight:600;padding:8px 14px;border-radius:3px;cursor:pointer;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink)}
+button:hover{border-color:var(--accent);color:var(--accent-ink)}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+button.primary:hover{background:var(--accent-ink);border-color:var(--accent-ink);color:var(--on-accent)}
+.dirty{font-size:13px;color:var(--neg)}
+
+/* ---- busca ---- */
+.searchbox{border:1px solid var(--rule);background:var(--surface);padding:18px;margin-top:22px;
+  display:flex;flex-direction:column;gap:14px}
+.searchrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=text]{flex:1 1 320px;min-width:0;font-family:"IBM Plex Mono",monospace;font-size:14px;
+  padding:9px 11px;border:1px solid var(--rule-strong);background:var(--surface-2);color:var(--ink);border-radius:3px}
+input[type=number]{width:78px;font-family:"IBM Plex Mono",monospace;font-size:13px;padding:8px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);color:var(--ink);border-radius:3px}
+label.chk{font-size:13px;display:inline-flex;align-items:center;gap:5px;color:var(--ink-2)}
+.field{font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.status{font-size:13px;color:var(--muted)}
+.hits{margin-top:20px;display:flex;flex-direction:column;gap:14px}
+.hit{border-left:2px solid var(--rule-strong);padding-left:14px}
+.hit .loc{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent-ink);margin-bottom:4px}
+.hit .txt{font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.hit mark{background:var(--accent-soft);color:var(--ink);padding:0 2px;border-radius:2px;font-weight:600}
+.examples{display:flex;flex-wrap:wrap;gap:8px}
+.examples button{font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:12px;padding:5px 9px}
+
+/* ---- diversos ---- */
+.note{border-left:2px solid var(--accent);background:var(--surface);padding:14px 18px;margin-top:22px;
+  font-size:14.5px;color:var(--ink-2);max-width:72ch}
+.note.warn{border-left-color:var(--neg)}
+details{border-top:1px solid var(--rule);padding:12px 0}
+details summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+";font-family:"IBM Plex Mono",monospace;color:var(--accent);margin-right:8px}
+details[open] summary::before{content:"–"}
+details .body{padding-top:10px;font-size:14.5px;color:var(--ink-2);max-width:74ch}
+pre{font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:var(--surface-2);border:1px solid var(--rule);
+  padding:12px 14px;overflow-x:auto;line-height:1.55;margin:12px 0 0}
+footer{padding:44px 0 64px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="eyebrow">Material de replicação · PA/MS 2 · UNESP Araraquara</div>
+  <h1>Os mecanismos de influência lobista sobre a constitucionalização de direitos sociais no processo constituinte venezuelano de 1999</h1>
+  <p class="dek">O grupo de direitos dos povos indígenas. Esta página abre ao público as três coisas que sustentam empiricamente a dissertação: o corpus das <i>Actas</i> da Assembleia Nacional Constituinte, a codificação do módulo VIII do CSSM com o cálculo de Li recalculável, e as buscas declaradas. Tudo roda no navegador; nada é digitado à mão em lugar nenhum.</p>
+  <div class="chapeu">
+    <span>Victor Gabriel da Silva Santos Megia</span>
+    <span>Orientação: Prof. Dr. Lucas Nascimento Ferraz Costa</span>
+    <span>Versão de qualificação</span>
+  </div>
+</div></header>
+
+<nav class="sticky"><div class="wrap">
+  <a href="#corpus">Corpus</a>
+  <a href="#codificacao">Codificação e Li</a>
+  <a href="#registro">As 44 buscas</a>
+  <a href="#busca">Busca nas Actas</a>
+  <a href="#local">Rodar localmente</a>
+</div></nav>
+
+<div class="wrap">
+
+<section id="corpus">
+  <div class="sechead"><span class="secnum">01</span><h2>O corpus</h2></div>
+  <p class="lede">Os quatro volumes das <i>Actas</i> da Assembleia Nacional Constituinte, convertidos de PDF em texto com <span class="mono">pdftotext</span> e conferidos página a página onde havia número impresso a conferir.</p>
+  <div class="tiles" id="tiles-corpus"></div>
+  <div class="scroll"><table id="t-vols">
+    <thead><tr><th>Volume</th><th class="n">Páginas</th><th class="n">Bytes</th><th class="n">Tomadas de palavra</th><th class="n">Páginas com léxico indígena</th><th>Paginação impressa</th></tr></thead>
+    <tbody></tbody></table></div>
+  <div class="note"><strong>A assimetria de paginação é um achado, não um defeito.</strong> Os volumes I e III trazem número de página impresso, e ele coincide com a página física em 971 de 972 e em 1.058 de 1.059 casos. Os volumes II e IV não trazem número impresso: para eles, toda citação desta pesquisa reporta a página do arquivo, e assim está declarado no Apêndice A.4.</div>
+  <h3>Datas de sessão registradas</h3>
+  <p class="lede">57 datas, de 3 de agosto de 1999 a 30 de janeiro de 2000. Entre 9 de setembro e 7 de outubro de 1999 há um intervalo de 28 dias sem sessão plenária registrada nas <i>Actas</i>.</p>
+  <div class="scroll" style="max-height:300px;overflow-y:auto"><table id="t-sessoes">
+    <thead><tr><th>Data</th><th>Tipo</th><th>Volume</th><th class="n">Página</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="codificacao">
+  <div class="sechead"><span class="secnum">02</span><h2>Codificação CSSM e cálculo de Li</h2></div>
+  <p class="lede">O módulo VIII do CSSM v2.0 (Costa, 2026) mede o grupo dos povos indígenas em seis subgrupos, cada um de 0 a 10. A influência lobista é calculada pela fórmula do modelo, sem alteração: <span class="mono">Li = |x − y| − |x′ − y|</span>, em que <span class="mono">y</span> é a preferência do grupo, <span class="mono">x</span> a posição inicial dos decisores e <span class="mono">x′</span> o resultado constitucional.</p>
+  <div class="scroll"><table id="t-cod">
+    <thead><tr>
+      <th>Subgrupo</th>
+      <th>y <span class="sub">pauta de março</span></th>
+      <th>x <span class="sub">proposta de 5 ago.</span></th>
+      <th>x′ <span class="sub">texto sancionado</span></th>
+      <th class="n">|x−y|</th><th class="n">|x′−y|</th><th class="n">Li</th>
+      <th>Situação de y</th>
+    </tr></thead><tbody></tbody></table></div>
+  <div class="row-actions">
+    <button class="primary" id="btn-reset">Restaurar a codificação da dissertação</button>
+    <span class="dirty" id="dirty" hidden>Valores alterados: os números abaixo já não são os da dissertação.</span>
+  </div>
+  <h3>Agregações</h3>
+  <p class="lede">A fórmula não muda; o que se declara é o domínio sobre o qual ela é agregada. Altere qualquer nota na tabela acima e as quatro agregações se recalculam.</p>
+  <div class="agg" id="aggs"></div>
+  <div class="note warn"><strong>Por que uma dimensão fica fora da média principal.</strong> Em IND.IV, representação política, o valor de y é silêncio documental: a pauta de março nada dispõe sobre representação em corpo legislativo ordinário — sua única menção a representação é o ingresso na própria Constituinte, que é outro objeto. A fórmula mede distância a um ponto ideal, e um silêncio codificado como zero é, para ela, indistinguível de uma preferência por ausência de direito. A dimensão é reportada isoladamente e fica fora da média principal.</div>
+  <h3>Dispositivo e justificativa de cada nota</h3>
+  <div id="just"></div>
+  <div class="note"><strong>Composição do score em IND.VI.</strong> <span id="pendencia"></span></div>
+</section>
+
+<section id="registro">
+  <div class="sechead"><span class="secnum">03</span><h2>As 44 buscas declaradas</h2></div>
+  <p class="lede">Toda busca feita no corpus está registrada com o seu código, a expressão regular exata e a finalidade. Os resultados que mais importam conferir: CONIVE com zero ocorrências, «regiones autónomas» com zero, e a emenda de fronteiras com 31. Clique em qualquer linha para rodá-la de novo na seção seguinte.</p>
+  <div class="scroll"><table id="t-buscas">
+    <thead><tr><th>Código</th><th>Rótulo</th><th>Expressão</th><th>Finalidade</th>
+      <th class="n">I</th><th class="n">II</th><th class="n">III</th><th class="n">IV</th><th class="n">Total</th><th class="n">Páginas</th><th></th></tr></thead>
+    <tbody></tbody></table></div>
+</section>
+
+<section id="busca">
+  <div class="sechead"><span class="secnum">04</span><h2>Busca livre nas Actas</h2></div>
+  <p class="lede">O mesmo procedimento do script <span class="mono">02_busca.py</span>, rodando aqui. O texto é normalizado antes da busca — quebras de linha e espaços múltiplos viram um espaço só — de modo que uma expressão de várias palavras é encontrada mesmo quando atravessa uma quebra de linha, o que é frequente num documento diagramado em coluna estreita.</p>
+  <div class="searchbox">
+    <div class="searchrow">
+      <input type="text" id="q" placeholder="expressão regular, p. ex.  medicina tradicional" spellcheck="false" autocomplete="off">
+      <button class="primary" id="btn-buscar">Buscar</button>
+    </div>
+    <div class="searchrow">
+      <span class="field">Volumes:</span>
+      <label class="chk"><input type="checkbox" class="vol" value="vol1" checked> I</label>
+      <label class="chk"><input type="checkbox" class="vol" value="vol2" checked> II</label>
+      <label class="chk"><input type="checkbox" class="vol" value="vol3" checked> III</label>
+      <label class="chk"><input type="checkbox" class="vol" value="vol4" checked> IV</label>
+      <span class="field">Contexto <input type="number" id="janela" value="800" min="80" max="4000" step="20"> caracteres</span>
+      <span class="field">Máximo <input type="number" id="maxn" value="40" min="1" max="500"> ocorrências</span>
+    </div>
+    <div class="examples">
+      <button data-ex="medicina tradicional">medicina tradicional</button>
+      <button data-ex="h[áa]bitat.{0,60}fronter">h[áa]bitat.{0,60}fronter</button>
+      <button data-ex="CONIVE">CONIVE</button>
+      <button data-ex="regiones aut[óo]nomas">regiones aut[óo]nomas</button>
+      <button data-ex="Luis Jes[úu]s Bello">Luis Jesús Bello</button>
+      <button data-ex="constituciones americanas">constituciones americanas</button>
+    </div>
+    <div class="status" id="status">Carregando o texto das Actas…</div>
+  </div>
+  <div class="hits" id="hits"></div>
+</section>
+
+<section id="local">
+  <div class="sechead"><span class="secnum">05</span><h2>Rodar localmente</h2></div>
+  <p class="lede">Esta página é uma vitrine do material; o material em si é um pacote de scripts em Python que usa apenas a biblioteca padrão. Quem quiser refazer a conversão dos PDFs, a caracterização do corpus, as 44 buscas e o cálculo de Li a partir do zero roda uma linha:</p>
+  <pre>bash reproduzir.sh</pre>
+  <p class="lede" style="margin-top:14px">O script encontra sozinho a própria pasta, detecta o interpretador Python, confere a presença e o tamanho dos quatro arquivos de texto, executa as três etapas em sequência e para na primeira que falhar, dizendo qual foi. Os valores esperados para conferência: 3.639 páginas e 15.042 tomadas de palavra no corpus; CONIVE em zero; e Li principal de +1,2000.</p>
+  <h3>O que esta página não faz</h3>
+  <p class="lede">Não substitui a leitura das <i>Actas</i>, não traz o texto da dissertação, e não decide nada. Uma ocorrência encontrada aqui é um ponto de partida para leitura, não uma evidência já qualificada: a distinção entre participação, acesso, atuação, êxito e influência é feita no texto, caso a caso, e não pode ser lida de uma contagem.</p>
+  <div class="note warn"><strong>Ausência de evidência é resultado de pesquisa.</strong> Zero ocorrências de CONIVE nas 3.639 páginas é um achado que a pesquisa registra e discute — não uma lacuna a ser preenchida por conjectura.</div>
+</section>
+
+</div>
+
+<footer><div class="wrap">
+  <p>Fontes primárias: <i>Actas</i> da Asamblea Nacional Constituyente, volumes I a IV. Instrumento: CSSM v2.0 (Costa, 2026), módulo VIII.</p>
+  <p>Página gerada a partir dos mesmos arquivos de dados que alimentam a dissertação: <span class="mono">codificacao_cssm.json</span>, <span class="mono">registro_de_buscas.json</span> e <span class="mono">corpus_caracterizacao.json</span>.</p>
+</div></footer>
+
+<script id="meta-json" type="application/json">__META__</script>
+<script id="actas-gz" type="text/plain">__ACTAS__</script>
+<script>
+(function(){
+"use strict";
+var META = JSON.parse(document.getElementById("meta-json").textContent);
+var DIMS = ["IND.I","IND.II","IND.III","IND.IV","IND.V","IND.VI"];
+var ROTULO = {"IND.I":"línguas","IND.II":"território e recursos","IND.III":"educação",
+  "IND.IV":"representação política","IND.V":"salvaguardas positivas","IND.VI":"outras garantias jurídicas"};
+var SITUACAO = {"IND.I":"documentada como piso","IND.II":"documentada","IND.III":"documentada",
+  "IND.IV":"silencio","IND.V":"documentada","IND.VI":"documentada"};
+var DOCS = {y:"AG", x:"T0P", xl:"DF"};
+var ROMANO = {vol1:"I",vol2:"II",vol3:"III",vol4:"IV"};
+var IMPRESSA = {vol1:true,vol2:false,vol3:true,vol4:false};
+
+/* ---------- 01 corpus ---------- */
+var vols = META.corpus.volumes;
+var totPag=0, totBytes=0, totFala=0, totLex=0;
+Object.keys(vols).forEach(function(k){
+  totPag+=vols[k].paginas; totBytes+=vols[k].bytes;
+  totFala+=vols[k].tomadas_de_palavra; totLex+=vols[k].paginas_com_lexico;
+});
+function br(n){return n.toLocaleString("pt-BR");}
+document.getElementById("tiles-corpus").innerHTML = [
+  ["v",br(totPag),"páginas de Actas"],
+  ["v",br(totFala),"tomadas de palavra identificadas"],
+  ["v",(totBytes/1048576).toFixed(1).replace(".",",")+" MB","de texto"],
+  ["v",META.corpus.sessoes.length,"datas de sessão"],
+  ["v",br(totLex)+" · "+(100*totLex/totPag).toFixed(1).replace(".",",")+"%","páginas com léxico indígena"]
+].map(function(t){return '<div class="tile"><div class="v">'+t[1]+'</div><div class="k">'+t[2]+'</div></div>';}).join("");
+
+var tb = document.querySelector("#t-vols tbody");
+Object.keys(vols).forEach(function(k){
+  var v = vols[k];
+  var tr = document.createElement("tr");
+  tr.innerHTML = "<td>"+k+"</td><td class='n'>"+br(v.paginas)+"</td><td class='n'>"+br(v.bytes)+
+    "</td><td class='n'>"+br(v.tomadas_de_palavra)+"</td><td class='n'>"+br(v.paginas_com_lexico)+"</td><td>"+
+    (v.paginacao_verificavel
+      ? "<span class='badge doc'>impressa</span> <span class='sub'>coincide em "+br(v.numero_impresso_coincide_com_a_fisica)+" de "+br(v.paginas)+"</span>"
+      : "<span class='badge sil'>ausente</span> <span class='sub'>cita-se a página do arquivo</span>")+"</td>";
+  tb.appendChild(tr);
+});
+var ts = document.querySelector("#t-sessoes tbody");
+META.corpus.sessoes.forEach(function(s){
+  var d = s.data.split("-");
+  var tr = document.createElement("tr");
+  tr.innerHTML = "<td class='mono'>"+d[2]+"/"+d[1]+"/"+d[0]+"</td><td>"+s.tipo+"</td><td>"+s.volume+"</td><td class='n'>"+s.pagina+"</td>";
+  ts.appendChild(tr);
+});
+
+/* ---------- 02 codificação e Li ---------- */
+var base = {};
+["y","x","xl"].forEach(function(role){
+  base[role] = {};
+  DIMS.forEach(function(d){ base[role][d] = META.codificacao.documentos[DOCS[role]][d].score; });
+});
+var cur = JSON.parse(JSON.stringify(base));
+
+function fmt(n){ return (n>=0?"+":"−") + Math.abs(n).toFixed(4).replace(".",","); }
+function media(a){ return a.length ? a.reduce(function(s,x){return s+x;},0)/a.length : null; }
+
+function calcular(){
+  var y=cur.y, x=cur.x, xl=cur.xl;
+  var L={}; DIMS.forEach(function(d){ L[d] = Math.abs(x[d]-y[d]) - Math.abs(xl[d]-y[d]); });
+  var docd = DIMS.filter(function(d){ return SITUACAO[d]!=="silencio"; });
+  var normal = DIMS.filter(function(d){ return x[d] < y[d]; });
+  var mx = media(DIMS.map(function(d){return x[d];}));
+  var my = media(DIMS.map(function(d){return y[d];}));
+  var mxl = media(DIMS.map(function(d){return xl[d];}));
+  return {
+    L:L,
+    aggs:[
+      {lbl:"cinco dimensões com y documentado", nota:"domínio principal", v:media(docd.map(function(d){return L[d];})), principal:true},
+      {lbl:"seis dimensões", nota:"inclui a dimensão de y silente", v:media(DIMS.map(function(d){return L[d];}))},
+      {lbl:normal.length+" dimensõe"+(normal.length===1?"":"s")+" em regime normal", nota:"apenas onde x < y", v:media(normal.map(function(d){return L[d];}))},
+      {lbl:"fórmula sobre as médias", nota:"aplicada às médias das seis dimensões", v:(Math.abs(mx-my)-Math.abs(mxl-my))}
+    ]
+  };
+}
+
+var tcod = document.querySelector("#t-cod tbody");
+DIMS.forEach(function(d){
+  var tr = document.createElement("tr");
+  tr.innerHTML =
+    "<td><strong>"+d+"</strong><div class='sub'>"+ROTULO[d]+"</div></td>"+
+    ["y","x","xl"].map(function(r){
+      return "<td><input class='score' type='number' min='0' max='10' step='1' data-role='"+r+"' data-dim='"+d+"' value='"+cur[r][d]+"'></td>";
+    }).join("")+
+    "<td class='n' data-c='a'></td><td class='n' data-c='b'></td><td class='n' data-c='li'></td>"+
+    "<td>"+(SITUACAO[d]==="silencio"
+      ? "<span class='badge sil'>silêncio documental</span>"
+      : "<span class='badge doc'>"+SITUACAO[d]+"</span>")+"</td>";
+  tcod.appendChild(tr);
+});
+
+function pintar(){
+  var r = calcular();
+  Array.prototype.forEach.call(tcod.rows, function(tr,i){
+    var d = DIMS[i];
+    var a = Math.abs(cur.x[d]-cur.y[d]), b = Math.abs(cur.xl[d]-cur.y[d]);
+    tr.querySelector("[data-c=a]").textContent = a;
+    tr.querySelector("[data-c=b]").textContent = b;
+    var td = tr.querySelector("[data-c=li]");
+    td.textContent = (r.L[d]>=0?"+":"−") + Math.abs(r.L[d]);
+    td.className = "n li " + (r.L[d]>=0 ? "pos":"neg");
+  });
+  document.getElementById("aggs").innerHTML = r.aggs.map(function(a){
+    var val = a.v===null ? "—" : fmt(a.v);
+    var cls = a.v===null ? "" : (a.v>=0 ? "li pos" : "li neg");
+    return "<div class='cell"+(a.principal?" principal":"")+"'><div class='val "+cls+"'>"+val+
+      "</div><div class='lbl'><strong>"+a.lbl+"</strong><br>"+a.nota+"</div></div>";
+  }).join("");
+  var alterado = DIMS.some(function(d){
+    return ["y","x","xl"].some(function(r2){ return cur[r2][d] !== base[r2][d]; });
+  });
+  document.getElementById("dirty").hidden = !alterado;
+}
+
+tcod.addEventListener("input", function(e){
+  var el = e.target;
+  if(!el.classList.contains("score")) return;
+  var v = parseInt(el.value,10);
+  if(isNaN(v)) return;
+  v = Math.max(0, Math.min(10, v));
+  el.value = v;
+  cur[el.dataset.role][el.dataset.dim] = v;
+  pintar();
+});
+document.getElementById("btn-reset").addEventListener("click", function(){
+  cur = JSON.parse(JSON.stringify(base));
+  Array.prototype.forEach.call(tcod.querySelectorAll("input.score"), function(el){
+    el.value = cur[el.dataset.role][el.dataset.dim];
+  });
+  pintar();
+});
+pintar();
+
+/* justificativas */
+document.getElementById("just").innerHTML = DIMS.map(function(d){
+  var linhas = ["y","x","xl"].map(function(r){
+    var c = META.codificacao.documentos[DOCS[r]][d];
+    var nome = r==="y" ? "y · pauta do Congresso Extraordinário, 25 mar. 1999"
+             : r==="x" ? "x · Ideas fundamentales, proposta de 5 ago. 1999"
+                       : "x′ · Constituição sancionada, 30 dez. 1999";
+    return "<p style='margin-top:8px'><strong>"+nome+" — "+c.score+"</strong>"+
+      (c.codigos && c.codigos.length ? " <span class='mono sub'>["+c.codigos.join(", ")+"]</span>" : "")+
+      "<br><span class='sub'>Dispositivo: "+c.dispositivo+". "+c.just+"</span></p>";
+  }).join("");
+  return "<details><summary>"+d+" · "+ROTULO[d]+"</summary><div class='body'>"+linhas+"</div></details>";
+}).join("");
+document.getElementById("pendencia").textContent = META.codificacao.pendencia;
+
+/* ---------- 03 registro de buscas ---------- */
+var tbus = document.querySelector("#t-buscas tbody");
+META.buscas.forEach(function(b){
+  var tr = document.createElement("tr");
+  tr.innerHTML = "<td class='mono'>"+b.codigo+"</td><td>"+b.rotulo+"</td>"+
+    "<td class='mono' style='font-size:12.5px'>"+b.expressao.replace(/</g,"&lt;")+"</td>"+
+    "<td class='sub'>"+b.finalidade+"</td>"+
+    ["I","II","III","IV"].map(function(v){
+      var n = b.ocorrencias[v];
+      return "<td class='n'"+(n===0?" style='color:var(--muted)'":"")+">"+n+"</td>";
+    }).join("")+
+    "<td class='n'><strong>"+b.total_ocorrencias+"</strong></td><td class='n'>"+b.total_paginas+"</td>"+
+    "<td><button data-run=\""+b.expressao.replace(/"/g,"&quot;")+"\">executar</button></td>";
+  tbus.appendChild(tr);
+});
+
+/* ---------- 04 busca ---------- */
+var ACTAS = null;
+var status = document.getElementById("status");
+var qEl = document.getElementById("q");
+var hits = document.getElementById("hits");
+
+function carregar(){
+  var b64 = document.getElementById("actas-gz").textContent.trim();
+  var bin = atob(b64);
+  var bytes = new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++) bytes[i] = bin.charCodeAt(i);
+  if(typeof DecompressionStream === "undefined"){
+    status.textContent = "Este navegador não descomprime o texto das Actas. Use um navegador atual, ou rode a busca localmente com 02_busca.py.";
+    return Promise.reject();
+  }
+  var ds = new DecompressionStream("gzip");
+  var stream = new Blob([bytes]).stream().pipeThrough(ds);
+  return new Response(stream).text().then(function(txt){
+    ACTAS = JSON.parse(txt);
+    var n = 0; Object.keys(ACTAS).forEach(function(v){ n += ACTAS[v].length; });
+    status.textContent = br(n)+" páginas carregadas. Busque por texto simples ou por expressão regular.";
+  });
+}
+var carregando = carregar().catch(function(){});
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+function buscar(){
+  if(!ACTAS){ status.textContent = "Ainda carregando o texto das Actas…"; return; }
+  var padrao = qEl.value.trim();
+  hits.innerHTML = "";
+  if(!padrao){ status.textContent = "Digite uma expressão."; return; }
+  var rx;
+  try { rx = new RegExp(padrao, "gi"); }
+  catch(err){ status.textContent = "Expressão regular inválida: "+err.message; return; }
+  var janela = Math.max(80, Math.min(4000, parseInt(document.getElementById("janela").value,10)||800));
+  var maxn = Math.max(1, Math.min(500, parseInt(document.getElementById("maxn").value,10)||40));
+  var sel = Array.prototype.filter.call(document.querySelectorAll("input.vol"), function(c){return c.checked;})
+                 .map(function(c){return c.value;});
+  var n = 0, porVol = {}, paginas = 0, frag = document.createDocumentFragment();
+  sel.forEach(function(v){
+    porVol[v] = 0;
+    var pgs = ACTAS[v];
+    for(var i=0;i<pgs.length;i++){
+      var p = pgs[i], m, achouNaPagina = false;
+      rx.lastIndex = 0;
+      while((m = rx.exec(p)) !== null){
+        if(m[0].length === 0){ rx.lastIndex++; continue; }
+        porVol[v]++;
+        if(!achouNaPagina){ paginas++; achouNaPagina = true; }
+        if(n < maxn){
+          var a = Math.max(0, m.index - Math.floor(janela/3));
+          var trecho = p.slice(a, a+janela);
+          var rel = m.index - a;
+          var html = esc(trecho.slice(0,rel)) + "<mark>" + esc(m[0]) + "</mark>" +
+                     esc(trecho.slice(rel + m[0].length));
+          var div = document.createElement("div");
+          div.className = "hit";
+          div.innerHTML = "<div class='loc'>volume "+ROMANO[v]+" · "+
+            (IMPRESSA[v] ? "p. impressa " : "p. do arquivo ") + (i+1) + "</div>"+
+            "<div class='txt'>"+(a>0?"… ":"")+html+((a+janela)<p.length?" …":"")+"</div>";
+          frag.appendChild(div);
+          n++;
+        }
+      }
+    }
+  });
+  hits.appendChild(frag);
+  var total = sel.reduce(function(s,v){return s+porVol[v];},0);
+  if(total === 0){
+    status.textContent = "Nenhuma ocorrência de /"+padrao+"/ nos volumes selecionados. Ausência de evidência é resultado de pesquisa: registre-a como tal.";
+  } else {
+    status.textContent = total+" ocorrência"+(total===1?"":"s")+" em "+paginas+" página"+(paginas===1?"":"s")+
+      " — "+sel.map(function(v){return ROMANO[v]+": "+porVol[v];}).join(" · ")+
+      (n < total ? ". Exibindo as "+n+" primeiras; amplie o máximo para ver mais." : ".");
+  }
+}
+
+document.getElementById("btn-buscar").addEventListener("click", buscar);
+qEl.addEventListener("keydown", function(e){ if(e.key === "Enter") buscar(); });
+document.querySelector(".examples").addEventListener("click", function(e){
+  if(e.target.dataset.ex){ qEl.value = e.target.dataset.ex; buscar(); }
+});
+tbus.addEventListener("click", function(e){
+  var p = e.target.dataset && e.target.dataset.run;
+  if(!p) return;
+  qEl.value = p;
+  document.getElementById("busca").scrollIntoView({behavior:"smooth", block:"start"});
+  carregando.then(buscar, function(){});
+});
+})();
+</script>

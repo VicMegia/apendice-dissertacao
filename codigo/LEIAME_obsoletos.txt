@@ -1,0 +1,24 @@
+SCRIPTS OBSOLETOS — NÃO EXECUTAR
+
+Os arquivos deste diretório pertencem a versões anteriores da pesquisa e produziriam
+números que contradizem a dissertação atual. São mantidos apenas como registro histórico.
+
+Motivo, arquivo por arquivo:
+
+04_robustez.py     Implementa a decomposição de Li em Li+ e E, que NÃO consta do modelo
+                   do projeto, foi construída indevidamente e foi eliminada da pesquisa.
+                   Opera ainda com a leitura dupla de y (y_A e y_R), igualmente eliminada.
+
+05_figuras.py      Gera figuras a partir de uma codificação anterior, já substituída
+                   pela que consta do Quadro 7 (x = 5,00; x′ = 8,50).
+
+07_auditoria.py    Auditoria da versão de 110 páginas, com os escores 5,50 e 8,50.
+                   Substituído por 34_valida_versao_orientando.py.
+
+06_apendice_B.py   Gera apêndice da estrutura de nove capítulos, que não existe mais.
+08_montar_docx.py  Monta a versão de 110 páginas, substituída.
+09_sumario.py      Gera sumário daquela versão, substituído.
+
+Os scripts em vigor estão em 06_codigo/. O cálculo de Li é feito por 03_css_li.py, que
+aplica a fórmula original do modelo e declara o domínio de agregação conforme o
+Apêndice E.3.
