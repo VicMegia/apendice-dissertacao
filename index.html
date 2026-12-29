@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apêndice A — Código e replicabilidade</title>
+<title>Apêndice — Repositório da pesquisa</title>
 <meta name="description" content="Código integral utilizado na dissertação de Victor Gabriel da Silva Santos Megia (UNESP, 2026) sobre a atuação indígena na Assembleia Nacional Constituinte venezuelana de 1999.">
 <style>
 :root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#62605a;--line:#e3e0d8;--code:#f2efe8;--acc:#1f5f8b;--side:#f5f3ee}
@@ -17,6 +17,7 @@ nav li a{display:block;padding:3px 6px;border-radius:4px;color:var(--fg);text-de
 nav li a:hover{background:var(--line)}
 nav li.np a{margin-top:14px;font-weight:600;font-size:13.5px;color:var(--acc)}
 nav input{width:100%;padding:7px 9px;margin:12px 0 4px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit}
+main a{color:var(--acc)}
 main{padding:40px 48px 80px;max-width:1000px}
 header .k{font:600 12px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
 h1{font-size:30px;line-height:1.2;margin:10px 0 6px}
@@ -36,16 +37,16 @@ pre{margin:0;padding:14px 16px;overflow:auto;max-height:560px;font-size:13px;lin
 @media print{nav,.bar{display:none} .wrap{display:block} pre{max-height:none;white-space:pre-wrap}}
 </style></head>
 <body><div class="wrap">
-<nav aria-label="Programas"><strong style="font-size:14px">Apêndice A</strong>
+<nav aria-label="Programas"><strong style="font-size:14px">Apêndice</strong>
 <input id="q" type="search" placeholder="Filtrar programas…" aria-label="Filtrar programas">
-<ul id="toc"><li class="np"><a href="#parte-i">Parte I — Constituição e caracterização do corpus</a></li><li><a href="#01-ingestao-actas-py"><code>01_ingestao_actas.py</code></a></li><li><a href="#31-caracteriza-corpus-py"><code>31_caracteriza_corpus.py</code></a></li><li><a href="#35-registro-de-buscas-py"><code>35_registro_de_buscas.py</code></a></li><li><a href="#02-busca-py"><code>02_busca.py</code></a></li><li><a href="#10-atores-py"><code>10_atores.py</code></a></li><li class="np"><a href="#parte-ii">Parte II — Codificação e cálculo</a></li><li><a href="#03-css-li-py"><code>03_css_li.py</code></a></li><li class="np"><a href="#parte-iii">Parte III — Verificação das citações</a></li><li><a href="#20-paginacao-teoria-py"><code>20_paginacao_teoria.py</code></a></li><li><a href="#20b-paginacao-fluxo-py"><code>20b_paginacao_fluxo.py</code></a></li><li><a href="#21-localiza-citacoes-py"><code>21_localiza_citacoes.py</code></a></li><li><a href="#22-auditoria-cap2-py"><code>22_auditoria_cap2.py</code></a></li><li><a href="#23-paginacao-cap3-py"><code>23_paginacao_cap3.py</code></a></li><li><a href="#23b-paginacao-cap3-layout-py"><code>23b_paginacao_cap3_layout.py</code></a></li><li><a href="#24-localiza-citacoes-cap3-py"><code>24_localiza_citacoes_cap3.py</code></a></li><li><a href="#25-auditoria-cap3-py"><code>25_auditoria_cap3.py</code></a></li><li><a href="#26-paginacao-cap4-py"><code>26_paginacao_cap4.py</code></a></li><li><a href="#26b-paginacao-cap4-layout-py"><code>26b_paginacao_cap4_layout.py</code></a></li><li><a href="#27-localiza-citacoes-cap4-py"><code>27_localiza_citacoes_cap4.py</code></a></li><li><a href="#28-auditoria-cap4-py"><code>28_auditoria_cap4.py</code></a></li><li><a href="#29-abnt-caixa-citacao-py"><code>29_abnt_caixa_citacao.py</code></a></li><li><a href="#32-corrige-paginas-py"><code>32_corrige_paginas.py</code></a></li><li><a href="#33-paginacao-novas-py"><code>33_paginacao_novas.py</code></a></li><li><a href="#34-valida-versao-orientando-py"><code>34_valida_versao_orientando.py</code></a></li><li class="np"><a href="#parte-iv">Parte IV — Montagem dos documentos</a></li><li><a href="#30-monta-volume-py"><code>30_monta_volume.py</code></a></li><li class="np"><a href="#parte-v">Parte V — Replicação e publicação</a></li><li><a href="#reproduzir-sh"><code>reproduzir.sh</code></a></li><li><a href="#40-pagina-web-py"><code>40_pagina_web.py</code></a></li><li><a href="#pagina-modelo-html"><code>pagina_modelo.html</code></a></li><li><a href="#41-apendice-codigo-py"><code>41_apendice_codigo.py</code></a></li><li><a href="#programas-retirados-de-uso"><code>Programas retirados de uso</code></a></li></ul></nav>
+<ul id="toc"><li class="np"><a href="#parte-i">Parte I — Constituição e caracterização do corpus</a></li><li><a href="#01-ingestao-actas-py"><code>01_ingestao_actas.py</code></a></li><li><a href="#31-caracteriza-corpus-py"><code>31_caracteriza_corpus.py</code></a></li><li><a href="#35-registro-de-buscas-py"><code>35_registro_de_buscas.py</code></a></li><li><a href="#02-busca-py"><code>02_busca.py</code></a></li><li><a href="#10-atores-py"><code>10_atores.py</code></a></li><li class="np"><a href="#parte-ii">Parte II — Codificação e cálculo</a></li><li><a href="#03-css-li-py"><code>03_css_li.py</code></a></li><li><a href="#42-li-etapas-py"><code>42_li_etapas.py</code></a></li><li class="np"><a href="#parte-iii">Parte III — Verificação das citações</a></li><li><a href="#20-paginacao-teoria-py"><code>20_paginacao_teoria.py</code></a></li><li><a href="#20b-paginacao-fluxo-py"><code>20b_paginacao_fluxo.py</code></a></li><li><a href="#21-localiza-citacoes-py"><code>21_localiza_citacoes.py</code></a></li><li><a href="#22-auditoria-cap2-py"><code>22_auditoria_cap2.py</code></a></li><li><a href="#23-paginacao-cap3-py"><code>23_paginacao_cap3.py</code></a></li><li><a href="#23b-paginacao-cap3-layout-py"><code>23b_paginacao_cap3_layout.py</code></a></li><li><a href="#24-localiza-citacoes-cap3-py"><code>24_localiza_citacoes_cap3.py</code></a></li><li><a href="#25-auditoria-cap3-py"><code>25_auditoria_cap3.py</code></a></li><li><a href="#26-paginacao-cap4-py"><code>26_paginacao_cap4.py</code></a></li><li><a href="#26b-paginacao-cap4-layout-py"><code>26b_paginacao_cap4_layout.py</code></a></li><li><a href="#27-localiza-citacoes-cap4-py"><code>27_localiza_citacoes_cap4.py</code></a></li><li><a href="#28-auditoria-cap4-py"><code>28_auditoria_cap4.py</code></a></li><li><a href="#29-abnt-caixa-citacao-py"><code>29_abnt_caixa_citacao.py</code></a></li><li><a href="#32-corrige-paginas-py"><code>32_corrige_paginas.py</code></a></li><li><a href="#33-paginacao-novas-py"><code>33_paginacao_novas.py</code></a></li><li><a href="#34-valida-versao-orientando-py"><code>34_valida_versao_orientando.py</code></a></li><li class="np"><a href="#parte-iv">Parte IV — Montagem dos documentos</a></li><li><a href="#30-monta-volume-py"><code>30_monta_volume.py</code></a></li><li class="np"><a href="#parte-v">Parte V — Replicação e publicação</a></li><li><a href="#reproduzir-sh"><code>reproduzir.sh</code></a></li><li><a href="#40-pagina-web-py"><code>40_pagina_web.py</code></a></li><li><a href="#pagina-modelo-html"><code>pagina_modelo.html</code></a></li><li><a href="#41-apendice-codigo-py"><code>41_apendice_codigo.py</code></a></li><li><a href="#programas-retirados-de-uso"><code>Programas retirados de uso</code></a></li><li class="np"><a href="#dados">Dados e resultados</a></li><li class="np"><a href="#anexos">Anexos — Fontes primárias</a></li><li class="np"><a href="#fontes">Demais fontes primárias</a></li></ul></nav>
 <main>
 <header><div class="k">Dissertação de mestrado · UNESP · 2026</div>
-<h1>Apêndice A — Codificação utilizada na dissertação e replicabilidade</h1>
-<p class="meta">Victor Gabriel da Silva Santos Megia. <em>Os mecanismos de influência lobista sobre a constitucionalização de direitos sociais no processo constituinte venezuelano de 1999</em>. Dissertação (Mestrado em Ciências Sociais) — Faculdade de Ciências e Letras, Universidade Estadual Paulista, Araraquara, 2026. Orientador: Prof. Dr. Lucas Nascimento Ferraz Costa.</p>
+<h1>Apêndice — Repositório da pesquisa</h1>
+<p class="meta">Victor Gabriel da Silva Santos Megia. <em>Lobby Indígena e Constitucionalização de Direitos na Assembleia Nacional Constituinte Venezuelana de 1999</em>. Dissertação (Mestrado em Ciências Sociais) — Faculdade de Ciências e Letras, Universidade Estadual Paulista, Araraquara, 2026. Orientador: Prof. Dr. Lucas Nascimento Ferraz Costa.</p>
 </header>
-<p>Este apêndice reúne o código utilizado na pesquisa, na íntegra e sem edição. Os trechos não foram transcritos: o documento é gerado por um programa que lê os arquivos de código no momento da geração, de modo que o apêndice não pode divergir do que foi executado.</p><p>Os programas estão organizados por função, e não por ordem de numeração. Cada um é precedido de um parágrafo que declara o que faz e por que existe. A numeração dos arquivos preserva a ordem cronológica em que foram escritos, o que explica que a sequência não coincida com a das partes deste apêndice.</p><p>Todos os programas em Python usam apenas a biblioteca padrão da linguagem. Não há dependência de pacotes externos, e portanto não há versão de biblioteca que possa alterar um resultado. As pontuações do módulo VIII do CSSM não estão escritas em nenhum programa: residem em codificacao_cssm.json, com o dispositivo e a justificativa de cada uma, e são lidas de lá.</p>
-<p class="cite">Esta página reúne 27 programas, organizados em cinco partes. Cada um aparece na íntegra, precedido da descrição do que faz; os botões permitem copiar o código ou baixá-lo como arquivo.</p>
+<p>Esta página reúne o código utilizado na pesquisa, na íntegra e sem edição, os dados da codificação, uma seleção de páginas das fontes primárias e os endereços das demais fontes.</p><p>Os programas estão organizados por função, e não por ordem de numeração. Cada um é precedido de um parágrafo que declara o que faz e por que existe. A numeração dos arquivos preserva a ordem cronológica em que foram escritos, o que explica que a sequência não coincida com a das partes deste apêndice.</p><p>Todos os programas em Python usam apenas a biblioteca padrão da linguagem. Não há dependência de pacotes externos, e portanto não há versão de biblioteca que possa alterar um resultado. As pontuações do módulo VIII do CSSM não estão escritas em nenhum programa: estão em codificacao_cssm.json, com os códigos aplicados a cada documento, e são lidas de lá.</p>
+<p class="cite">Esta página reúne 28 programas, organizados em cinco partes. Cada um aparece na íntegra, precedido da descrição do que faz; os botões permitem copiar o código ou baixá-lo como arquivo.</p>
 <h2 id="parte-i">Parte I — Constituição e caracterização do corpus</h2><p>Os cinco programas desta parte transformam os quatro volumes das Actas em um corpus consultável e o descrevem. Nenhum deles interpreta o conteúdo: medem, contam e localizam.</p><section class="prog" id="01-ingestao-actas-py"><h3><code>01_ingestao_actas.py</code></h3><p>Converte os quatro PDFs das Actas em texto por meio do pdftotext, preservando o caractere de separação de página, e confere o número impresso no rodapé de cada página contra a posição física do arquivo. A conferência é o que sustenta a distinção, mantida em todas as citações, entre página impressa nos volumes I e III e página do arquivo nos volumes II e IV.</p><div class="code"><div class="bar"><span>41 linhas</span><button class="copy" type="button">Copiar</button><button class="dl" type="button" data-name="01_ingestao_actas.py">Baixar</button></div><pre><code># -*- coding: utf-8 -*-
 &quot;&quot;&quot;PA/MS 2 — ingestão dos quatro volumes das Actas.
 Converte os PDFs em texto preservando a quebra de página (\f) e verifica que a
@@ -435,7 +436,7 @@ if __name__==&quot;__main__&quot;:
     with open(saida,&quot;w&quot;,newline=&quot;&quot;,encoding=&quot;utf-8&quot;) as f:
         w=csv.writer(f); w.writerow([&quot;constituinte&quot;,&quot;total&quot;,&quot;vol_I&quot;,&quot;vol_II&quot;,&quot;vol_III&quot;,&quot;vol_IV&quot;]); w.writerows(linhas)
     print(&quot;atores identificados:&quot;, len(linhas), &quot;-&gt;&quot;, saida)
-    for r in linhas[:30]: print(&quot;  %-34s %3d  (I %2d | II %2d | III %2d | IV %2d)&quot; % (r[0],r[1],r[2],r[3],r[4],r[5]))</code></pre></div></section><h2 id="parte-ii">Parte II — Codificação e cálculo</h2><p>Esta parte contém o único programa que calcula os resultados substantivos da dissertação. A fórmula não é alterada em nenhum ponto; o que o programa declara é o domínio sobre o qual ela é agregada.</p><section class="prog" id="03-css-li-py"><h3><code>03_css_li.py</code></h3><p>Aplica a fórmula do modelo, Li = |x − y| − |x′ − y|, à codificação do módulo VIII do CSSM, subgrupo a subgrupo, e reporta as cinco agregações. Lê as pontuações de codificacao_cssm.json, que é a fonte única de verdade: nenhum escore é digitado no código. A dimensão em que y é silêncio documental fica fora da média principal, pela razão exposta na seção 4.2.</p><div class="code"><div class="bar"><span>127 linhas</span><button class="copy" type="button">Copiar</button><button class="dl" type="button" data-name="03_css_li.py">Baixar</button></div><pre><code># -*- coding: utf-8 -*-
+    for r in linhas[:30]: print(&quot;  %-34s %3d  (I %2d | II %2d | III %2d | IV %2d)&quot; % (r[0],r[1],r[2],r[3],r[4],r[5]))</code></pre></div></section><h2 id="parte-ii">Parte II — Codificação e cálculo</h2><p>Esta parte contém o único programa que calcula os resultados substantivos da dissertação. A fórmula não é alterada em nenhum ponto; o que o programa declara é o domínio sobre o qual ela é agregada.</p><section class="prog" id="03-css-li-py"><h3><code>03_css_li.py</code></h3><p>Aplica a fórmula do modelo, Li = |x − y| − |x′ − y|, à codificação do módulo VIII do CSSM, subgrupo a subgrupo, e reporta as cinco agregações. Lê as pontuações de codificacao_cssm.json, que é a fonte única de verdade: nenhum escore é digitado no código. A dimensão em que y é silêncio documental fica fora da média de cinco dimensões. A estimativa principal da dissertação utiliza as seis dimensões e é calculada por 42_li_etapas.py.</p><div class="code"><div class="bar"><span>127 linhas</span><button class="copy" type="button">Copiar</button><button class="dl" type="button" data-name="03_css_li.py">Baixar</button></div><pre><code># -*- coding: utf-8 -*-
 &quot;&quot;&quot;PA/MS 2 — cálculo da influência lobista sobre o módulo VIII do CSSM.
 
 Aplica, sem alteração, a fórmula do modelo do projeto:
@@ -561,7 +562,78 @@ def main():
 
 
 if __name__ == &quot;__main__&quot;:
-    main()</code></pre></div></section><h2 id="parte-iii">Parte III — Verificação das citações</h2><p>Esta parte reúne a rotina de auditoria das citações literais. O procedimento tem três estágios, repetidos para cada capítulo: reconstruir a paginação impressa das obras a partir de duas extrações independentes do mesmo PDF; localizar cada citação literal do capítulo nessas extrações; e auditar o resultado, reportando as citações não localizadas e as divergências de atribuição e de página.</p><p>Os programas desta parte não são executáveis fora do ambiente original da pesquisa, porque apontam para os PDFs da bibliografia secundária, que são obras sob direito autoral e não integram o material de replicação. Constam aqui como registro do procedimento.</p><section class="prog" id="20-paginacao-teoria-py"><h3><code>20_paginacao_teoria.py</code></h3><p>Reconstrói a paginação impressa das obras teóricas do Capítulo 2, aceitando um número de página apenas quando uma página vizinha carrega n±1 e interpolando lacunas somente quando o intervalo impresso iguala o físico.</p><div class="code"><div class="bar"><span>90 linhas</span><button class="copy" type="button">Copiar</button><button class="dl" type="button" data-name="20_paginacao_teoria.py">Baixar</button></div><pre><code># -*- coding: utf-8 -*-
+    main()</code></pre></div></section><section class="prog" id="42-li-etapas-py"><h3><code>42_li_etapas.py</code></h3><p>Reproduz as Tabelas 1 e 2 da dissertação: calcula Lᵢ por etapa com a pauta de março (y) e com o informe da comissão (y′), por dimensão e para o grupo.</p><div class="code"><div class="bar"><span>71 linhas</span><button class="copy" type="button">Copiar</button><button class="dl" type="button" data-name="42_li_etapas.py">Baixar</button></div><pre><code># -*- coding: utf-8 -*-
+&quot;&quot;&quot;Reproduz as Tabelas 1 e 2 da dissertação a partir do Quadro 7.
+
+    Li = |x - y| - |x&#x27; - y|
+
+Calcula Li nas etapas T0 -&gt; T1, T1 -&gt; T2 e T0 -&gt; T2, com a pauta de março (y) e
+com o informe da comissão (y&#x27;), por dimensão, sobre as médias dos documentos e
+pela média dos Li, com e sem a dimensão de representação política.
+
+Fonte: 05_dados_processados/codificacao_cssm.json
+Saídas: 07_tabelas/tabela1_li_por_dimensao.csv e 07_tabelas/tabela2_li_por_etapa.csv
+Uso: python3 codigo/42_li_etapas.py
+&quot;&quot;&quot;
+import csv, json, os
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOCS = json.load(open(os.path.join(BASE, &quot;05_dados_processados&quot;, &quot;codificacao_cssm.json&quot;),
+                      encoding=&quot;utf-8&quot;))[&quot;documentos&quot;]
+DIMS = [&quot;IND.I&quot;, &quot;IND.II&quot;, &quot;IND.III&quot;, &quot;IND.IV&quot;, &quot;IND.V&quot;, &quot;IND.VI&quot;]
+ETAPAS = [(&quot;T0P&quot;, &quot;T1&quot;), (&quot;T1&quot;, &quot;DF&quot;), (&quot;T0P&quot;, &quot;DF&quot;)]
+REFS = [(&quot;AG&quot;, &quot;março (y)&quot;), (&quot;INF&quot;, &quot;informe (y&#x27;)&quot;)]
+
+
+def media(v):
+    return sum(v) / len(v)
+
+
+def li(x, xl, y):
+    return abs(x - y) - abs(xl - y)
+
+
+def s(doc, dim):
+    return DOCS[doc][dim][&quot;score&quot;]
+
+
+def das_medias(ref, a, b, dims):
+    return li(*(media([s(d, k) for k in dims]) for d in (a, b, ref)))
+
+
+def media_dos_li(ref, a, b, dims):
+    return media([li(s(a, k), s(b, k), s(ref, k)) for k in dims])
+
+
+def grava(nome, cab, linhas):
+    pasta = os.path.join(BASE, &quot;07_tabelas&quot;)
+    os.makedirs(pasta, exist_ok=True)
+    with open(os.path.join(pasta, nome), &quot;w&quot;, newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as fh:
+        csv.writer(fh).writerows([cab] + linhas)
+    print(&quot;\n&quot; + nome)
+    for l in [cab] + linhas:
+        print(&quot;  &quot; + &quot; | &quot;.join(str(c) for c in l))
+
+
+def main():
+    t1 = [[k] + [li(s(a, k), s(b, k), s(r, k)) for r, _ in REFS for a, b in ETAPAS]
+          for k in DIMS]
+    t1.append([&quot;médias&quot;] + [&quot;%+.2f&quot; % das_medias(r, a, b, DIMS)
+                             for r, _ in REFS for a, b in ETAPAS])
+    grava(&quot;tabela1_li_por_dimensao.csv&quot;,
+          [&quot;dimensao&quot;, &quot;y_T0T1&quot;, &quot;y_T1T2&quot;, &quot;y_total&quot;, &quot;yl_T0T1&quot;, &quot;yl_T1T2&quot;, &quot;yl_total&quot;], t1)
+    t2 = []
+    for dims, rot in ((DIMS, &quot;todas&quot;), ([k for k in DIMS if k != &quot;IND.IV&quot;], &quot;sem representação&quot;)):
+        for nome, f in ((&quot;Li das médias&quot;, das_medias), (&quot;média dos Li&quot;, media_dos_li)):
+            for r, rr in REFS:
+                t2.append([rr, nome, rot] + [&quot;%+.2f&quot; % f(r, a, b, dims) for a, b in ETAPAS])
+    grava(&quot;tabela2_li_por_etapa.csv&quot;,
+          [&quot;referencia&quot;, &quot;calculo&quot;, &quot;dimensoes&quot;, &quot;T0_T1&quot;, &quot;T1_T2&quot;, &quot;T0_T2&quot;], t2)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></section><h2 id="parte-iii">Parte III — Verificação das citações</h2><p>Esta parte reúne a rotina de auditoria das citações literais. O procedimento tem três estágios, repetidos para cada capítulo: reconstruir a paginação impressa das obras a partir de duas extrações independentes do mesmo PDF; localizar cada citação literal do capítulo nessas extrações; e auditar o resultado, reportando as citações não localizadas e as divergências de atribuição e de página.</p><p>Os programas desta parte não são executáveis fora do ambiente original da pesquisa, porque apontam para os PDFs da bibliografia secundária, que são obras sob direito autoral e não integram o material de replicação. Constam aqui como registro do procedimento.</p><section class="prog" id="20-paginacao-teoria-py"><h3><code>20_paginacao_teoria.py</code></h3><p>Reconstrói a paginação impressa das obras teóricas do Capítulo 2, aceitando um número de página apenas quando uma página vizinha carrega n±1 e interpolando lacunas somente quando o intervalo impresso iguala o físico.</p><div class="code"><div class="bar"><span>90 linhas</span><button class="copy" type="button">Copiar</button><button class="dl" type="button" data-name="20_paginacao_teoria.py">Baixar</button></div><pre><code># -*- coding: utf-8 -*-
 &quot;&quot;&quot;Mapa de paginação impressa dos textos teóricos.
 
 Cada .txt vem de `pdftotext -layout`, com \f separando páginas físicas. O que
@@ -3254,6 +3326,7 @@ Motivo, arquivo por arquivo:
 Os scripts em vigor estão em 06_codigo/. O cálculo de Li é feito por 03_css_li.py, que
 aplica a fórmula original do modelo e declara o domínio de agregação conforme o
 Apêndice E.3.</code></pre></div></section>
+<h2 id="dados">Dados e resultados</h2><ul><li><a href="05_dados_processados/codificacao_cssm.csv">05_dados_processados/codificacao_cssm.csv</a>: Codificação do CSSM: códigos e pontuações dos cinco documentos (Quadro 7 da dissertação).</li><li><a href="05_dados_processados/codificacao_cssm.json">05_dados_processados/codificacao_cssm.json</a>: A mesma codificação, no formato lido pelos programas.</li><li><a href="05_dados_processados/registro_de_buscas.json">05_dados_processados/registro_de_buscas.json</a>: Registro das 44 buscas realizadas nas Actas.</li><li><a href="07_tabelas/tabela1_li_por_dimensao.csv">07_tabelas/tabela1_li_por_dimensao.csv</a>: Resultados da Tabela 1.</li><li><a href="07_tabelas/tabela2_li_por_etapa.csv">07_tabelas/tabela2_li_por_etapa.csv</a>: Resultados da Tabela 2.</li></ul><p>O programa codigo/42_li_etapas.py reproduz as Tabelas 1 e 2 a partir da codificação. O programa codigo/03_css_li.py, anterior, compara apenas a proposta presidencial e o texto sancionado e apresenta como principal a média de cinco dimensões; na dissertação, a estimativa principal utiliza as seis.</p><h2 id="anexos">Anexos — Fontes primárias</h2><p>Seleção de páginas das fontes primárias citadas na dissertação, em espanhol e sem alteração do conteúdo. Cada PDF das Actas reúne as páginas de um volume e traz marcadores com o número da página citada. Nos volumes II e IV, sem numeração impressa, o número é o da página do arquivo digital.</p><section class="prog"><h3>Informe da Comissão dos Direitos dos Povos Indígenas</h3><p class="meta">Bello (2005), p. 432-439. Na dissertação: Anexo A.</p><ul><li>p. 432-439: informe da comissão, na íntegra</li></ul><p><a href="anexos/01_informe_comissao_tematica_bello_2005_p432-439.pdf">Abrir o PDF</a></p></section><section class="prog"><h3>Proposta presidencial e criação da comissão</h3><p class="meta">ANC (1999a), v. I.</p><ul><li>p. 9: ordem do dia</li><li>p. 25: apresentação da proposta presidencial</li><li>p. 48: registro do recebimento da proposta</li><li>p. 258: proposta de Nohelí Pocaterra</li><li>p. 263-265: apoio à criação da comissão</li><li>p. 275: votação</li></ul><p><a href="anexos/02_actas_vol1_proposta_presidencial_e_comissao.pdf">Abrir o PDF</a></p></section><section class="prog"><h3>Apresentação do informe e línguas indígenas</h3><p class="meta">ANC (1999b), v. II. Na dissertação: Anexo B (p. 241-242).</p><ul><li>p. 87-92: exposição de Pocaterra em 18 de outubro</li><li>p. 228-242: debate e votação do uso oficial das línguas</li></ul><p><a href="anexos/03_actas_vol2_informe_e_linguas.pdf">Abrir o PDF</a></p></section><section class="prog"><h3>Negociações e votações em plenário</h3><p class="meta">ANC (1999c), v. III. Na dissertação: Anexo C (p. 284-286) e Anexo D (p. 796-797).</p><ul><li>p. 60-74: território, soberania e pedido de adiamento</li><li>p. 284-286: relato de Istúriz sobre a comissão mista</li><li>p. 289-291: redação sobre o hábitat indígena</li><li>p. 298-299: intervenção de Pocaterra em 3 de novembro</li><li>p. 468-469: acordo sobre hábitat e justiça indígena</li><li>p. 476-477: intervenção de José Luis González</li><li>p. 791-792 e 796-797: hábitat nas fronteiras, emenda e votação</li><li>p. 872-874: segunda discussão sobre as línguas</li><li>p. 987-989: saúde e medicina tradicional</li></ul><p><a href="anexos/04_actas_vol3_negociacoes_e_votacoes.pdf">Abrir o PDF</a></p></section><section class="prog"><h3>Representação política e regras eleitorais</h3><p class="meta">ANC (1999d), v. IV. Na dissertação: Anexo E (p. 70-71).</p><ul><li>p. 70-75: regras de representação e exigência linguística</li></ul><p><a href="anexos/05_actas_vol4_regras_eleitorais.pdf">Abrir o PDF</a></p></section><p>O relato de Bello (2005, p. 62-64) sobre a proposta indígena de setembro não foi reproduzido aqui; pode ser lido na edição que a IWGIA mantém em acesso público: <a href="https://www.iwgia.org/en/documents-and-publications/documents/74-iwgia-derechos-de-los-pueblos-indigenas-en-el-nuevo-ordenamiento-juridico-venezolano-2005-es/file.html">Bello (2005)</a>.</p><p class="cite">ANC — ASAMBLEA NACIONAL CONSTITUYENTE. Gaceta Constituyente (Diario de Debates). Caracas: Imprenta del Congreso de la República, 1999a-1999d. 4 v.</p><p class="cite">BELLO, Luis Jesús. Derechos de los pueblos indígenas en el nuevo ordenamiento jurídico venezolano. Copenhague: IWGIA, 2005.</p><h2 id="fontes">Demais fontes primárias</h2><ul><li><a href="http://abyayala.nativeweb.org/venezuela/conive1.html">CONIVE. Congreso Extraordinario de los Pueblos Indígenas de Venezuela: hacia la Asamblea Nacional Constituyente (1999)</a>. Documento de convocação do Congresso de março; é a pauta indígena (y) da codificação.</li><li><a href="https://es.amazonwatch.org/news/1999/0719-indigenous-leaders-elect-three-representatives-to-historical-process">Consejo Nacional Indígena de Venezuela. Comunicado de 19 de julho de 1999</a>. Eleição dos três representantes indígenas e compromisso com o plano aprovado em março.</li><li><a href="https://watanibasocioambiental.org/wp-content/uploads/2022/01/IWGIA-Derechos-de-los-Pueblos-Indigenas-en-el-nuevo-ordenamiento-juridico-venezolano-2005-ES-1.pdf">Bello (2005), livro completo</a>. Resume as conclusões do Congresso de março (p. 52-56), relata a proposta indígena de setembro (p. 62-64) e reproduz o informe da comissão (p. 432-439).</li><li><a href="https://urru.org/videosbolibananos/VB_1999/19990805_Propuesta_Constitucion_Chavez.pdf">Chávez Frías. Ideas fundamentales para la Constitución Bolivariana de la V República (1999)</a>. Proposta presidencial de 5 de agosto (T0).</li><li><a href="https://datacons.com.br/">Costa (2026). Codebook do CSSM</a>. Métricas e códigos utilizados na codificação.</li></ul>
 </main></div>
 <script>
 document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.code').querySelector('code').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1500)})})});
