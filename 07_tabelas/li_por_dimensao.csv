@@ -1,0 +1,7 @@
+subgrupo,rotulo,y,x,x_linha,dist_x_y,dist_xl_y,Li,situacao_de_y,regime
+IND.I,línguas,6,6,10,0,4,-4,documentada como piso,x igual a y — todo ganho conta negativo
+IND.II,território e recursos,10,9,10,1,0,1,documentada,x abaixo de y — regime normal
+IND.III,educação,7,7,7,0,0,0,documentada,x igual a y — todo ganho conta negativo
+IND.IV,representação política,0,5,8,5,8,-3,silencio,x acima de y — todo ganho conta negativo
+IND.V,salvaguardas positivas,5,0,6,5,1,4,documentada,x abaixo de y — regime normal
+IND.VI,outras garantias jurídicas,9,3,10,6,1,5,documentada,x abaixo de y — regime normal
