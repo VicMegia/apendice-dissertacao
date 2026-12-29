@@ -8,6 +8,7 @@ Material de apoio da dissertação de mestrado de **Victor Gabriel da Silva Sant
 - `codigo/`: os programas em arquivos separados.
 - `05_dados_processados/` e `07_tabelas/`: codificação do CSSM, registro das buscas e resultados.
 - `anexos/`: seleção de páginas das fontes primárias (cinco PDFs).
+- `anexos/actas_completas/`: os quatro volumes das Actas da Assembleia, na íntegra.
 
 Todos os programas em Python usam apenas a biblioteca padrão.
 
@@ -39,6 +40,17 @@ O relato de Bello (2005, p. 62-64) sobre a proposta indígena de setembro não f
 
 - ANC — ASAMBLEA NACIONAL CONSTITUYENTE. Gaceta Constituyente (Diario de Debates). Caracas: Imprenta del Congreso de la República, 1999a-1999d. 4 v.
 - BELLO, Luis Jesús. Derechos de los pueblos indígenas en el nuevo ordenamiento jurídico venezolano. Copenhague: IWGIA, 2005.
+
+## Actas completas
+
+Os quatro volumes do diário de debates da Assembleia, na íntegra: 3.635 páginas. Os volumes I, II e III estão divididos em duas partes. O número de cada página no leitor de PDF é o mesmo utilizado nas citações da dissertação.
+
+| Volume | Sessões | Páginas | Arquivos |
+|---|---|---|---|
+| Volume I | sessões 1 a 19, de 3 de agosto a 9 de setembro de 1999 | 971 | [p. 1-486](anexos/actas_completas/actas_vol1_p0001-0486.pdf) e [p. 487-971](anexos/actas_completas/actas_vol1_p0487-0971.pdf) |
+| Volume II | sessões 20 a 31, de 7 a 30 de outubro de 1999 | 992 | [p. 1-496](anexos/actas_completas/actas_vol2_p0001-0496.pdf) e [p. 497-992](anexos/actas_completas/actas_vol2_p0497-0992.pdf) |
+| Volume III | sessões 32 a 43, de 31 de outubro a 13 de novembro de 1999 | 1.058 | [p. 1-529](anexos/actas_completas/actas_vol3_p0001-0529.pdf) e [p. 530-1058](anexos/actas_completas/actas_vol3_p0530-1058.pdf) |
+| Volume IV | sessões 44 a 62, de 14 de novembro de 1999 a 30 de janeiro de 2000 | 614 | [p. 1-614](anexos/actas_completas/actas_vol4_p0001-0614.pdf) |
 
 ## Demais fontes primárias
 
