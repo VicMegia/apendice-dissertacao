@@ -1,0 +1,208 @@
+{
+ "nota": "Transcrição do Quadro 7 da dissertação (códigos e scores). AG = y; INF = y′; T0P = T0; T1; DF = T2.",
+ "fonte": "Codebook do CSSM: Costa (2026).",
+ "documentos": {
+  "AG": {
+   "IND.I": {
+    "codigos": [
+     "ULR"
+    ],
+    "score": 6
+   },
+   "IND.II": {
+    "codigos": [
+     "ITP",
+     "LPP"
+    ],
+    "score": 10
+   },
+   "IND.III": {
+    "codigos": [
+     "ISES"
+    ],
+    "score": 7
+   },
+   "IND.IV": {
+    "codigos": [],
+    "score": 0
+   },
+   "IND.V": {
+    "codigos": [
+     "SHSI"
+    ],
+    "score": 5
+   },
+   "IND.VI": {
+    "codigos": [
+     "RIP",
+     "RSD"
+    ],
+    "score": 9
+   }
+  },
+  "INF": {
+   "IND.I": {
+    "codigos": [
+     "ULR"
+    ],
+    "score": 6
+   },
+   "IND.II": {
+    "codigos": [
+     "ITP",
+     "LPP"
+    ],
+    "score": 10
+   },
+   "IND.III": {
+    "codigos": [
+     "ISES",
+     "ILP"
+    ],
+    "score": 10
+   },
+   "IND.IV": {
+    "codigos": [
+     "PRIG"
+    ],
+    "score": 8
+   },
+   "IND.V": {
+    "codigos": [
+     "TEIG",
+     "SHSI",
+     "RSP"
+    ],
+    "score": 10
+   },
+   "IND.VI": {
+    "codigos": [
+     "RIP",
+     "RSD",
+     "RLE"
+    ],
+    "score": 9
+   }
+  },
+  "T0P": {
+   "IND.I": {
+    "codigos": [
+     "ULR"
+    ],
+    "score": 6
+   },
+   "IND.II": {
+    "codigos": [
+     "ITP"
+    ],
+    "score": 9
+   },
+   "IND.III": {
+    "codigos": [
+     "ISES"
+    ],
+    "score": 7
+   },
+   "IND.IV": {
+    "codigos": [
+     "IGR"
+    ],
+    "score": 5
+   },
+   "IND.V": {
+    "codigos": [],
+    "score": 0
+   },
+   "IND.VI": {
+    "codigos": [
+     "RSD"
+    ],
+    "score": 3
+   }
+  },
+  "T1": {
+   "IND.I": {
+    "codigos": [
+     "GILP"
+    ],
+    "score": 3
+   },
+   "IND.II": {
+    "codigos": [
+     "ITP",
+     "LPP"
+    ],
+    "score": 10
+   },
+   "IND.III": {
+    "codigos": [
+     "ISES"
+    ],
+    "score": 7
+   },
+   "IND.IV": {
+    "codigos": [
+     "IGR"
+    ],
+    "score": 5
+   },
+   "IND.V": {
+    "codigos": [
+     "SHSI",
+     "RSP"
+    ],
+    "score": 6
+   },
+   "IND.VI": {
+    "codigos": [
+     "RIP",
+     "RSD"
+    ],
+    "score": 9
+   }
+  },
+  "DF": {
+   "IND.I": {
+    "codigos": [
+     "OUNL"
+    ],
+    "score": 10
+   },
+   "IND.II": {
+    "codigos": [
+     "ITP",
+     "LPP"
+    ],
+    "score": 10
+   },
+   "IND.III": {
+    "codigos": [
+     "ISES"
+    ],
+    "score": 7
+   },
+   "IND.IV": {
+    "codigos": [
+     "PRIG"
+    ],
+    "score": 8
+   },
+   "IND.V": {
+    "codigos": [
+     "SHSI",
+     "RSP"
+    ],
+    "score": 6
+   },
+   "IND.VI": {
+    "codigos": [
+     "RIP",
+     "PDI",
+     "RSD",
+     "RLE"
+    ],
+    "score": 10
+   }
+  }
+ }
+}

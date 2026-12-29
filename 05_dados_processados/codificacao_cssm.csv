@@ -1,0 +1,31 @@
+sigla,documento,fonte,dimensao,rotulo,codigos,score
+AG,pauta de março (y),"CONIVE (1999), documento de convocação",IND.I,idiomas,ULR,6
+AG,pauta de março (y),"CONIVE (1999), documento de convocação",IND.II,território e recursos,ITP; LPP,10
+AG,pauta de março (y),"CONIVE (1999), documento de convocação",IND.III,educação,ISES,7
+AG,pauta de março (y),"CONIVE (1999), documento de convocação",IND.IV,representação política,,0
+AG,pauta de março (y),"CONIVE (1999), documento de convocação",IND.V,salvaguardas positivas,SHSI,5
+AG,pauta de março (y),"CONIVE (1999), documento de convocação",IND.VI,salvaguardas jurídicas,RIP; RSD,9
+INF,informe da comissão (y′),"Bello (2005), p. 432-439",IND.I,idiomas,ULR,6
+INF,informe da comissão (y′),"Bello (2005), p. 432-439",IND.II,território e recursos,ITP; LPP,10
+INF,informe da comissão (y′),"Bello (2005), p. 432-439",IND.III,educação,ISES; ILP,10
+INF,informe da comissão (y′),"Bello (2005), p. 432-439",IND.IV,representação política,PRIG,8
+INF,informe da comissão (y′),"Bello (2005), p. 432-439",IND.V,salvaguardas positivas,TEIG; SHSI; RSP,10
+INF,informe da comissão (y′),"Bello (2005), p. 432-439",IND.VI,salvaguardas jurídicas,RIP; RSD; RLE,9
+T0P,proposta presidencial (T0),Chávez Frías (1999),IND.I,idiomas,ULR,6
+T0P,proposta presidencial (T0),Chávez Frías (1999),IND.II,território e recursos,ITP,9
+T0P,proposta presidencial (T0),Chávez Frías (1999),IND.III,educação,ISES,7
+T0P,proposta presidencial (T0),Chávez Frías (1999),IND.IV,representação política,IGR,5
+T0P,proposta presidencial (T0),Chávez Frías (1999),IND.V,salvaguardas positivas,,0
+T0P,proposta presidencial (T0),Chávez Frías (1999),IND.VI,salvaguardas jurídicas,RSD,3
+T1,capítulo de 3 de novembro (T1),ANC (1999c),IND.I,idiomas,GILP,3
+T1,capítulo de 3 de novembro (T1),ANC (1999c),IND.II,território e recursos,ITP; LPP,10
+T1,capítulo de 3 de novembro (T1),ANC (1999c),IND.III,educação,ISES,7
+T1,capítulo de 3 de novembro (T1),ANC (1999c),IND.IV,representação política,IGR,5
+T1,capítulo de 3 de novembro (T1),ANC (1999c),IND.V,salvaguardas positivas,SHSI; RSP,6
+T1,capítulo de 3 de novembro (T1),ANC (1999c),IND.VI,salvaguardas jurídicas,RIP; RSD,9
+DF,texto sancionado (T2),Venezuela (1999),IND.I,idiomas,OUNL,10
+DF,texto sancionado (T2),Venezuela (1999),IND.II,território e recursos,ITP; LPP,10
+DF,texto sancionado (T2),Venezuela (1999),IND.III,educação,ISES,7
+DF,texto sancionado (T2),Venezuela (1999),IND.IV,representação política,PRIG,8
+DF,texto sancionado (T2),Venezuela (1999),IND.V,salvaguardas positivas,SHSI; RSP,6
+DF,texto sancionado (T2),Venezuela (1999),IND.VI,salvaguardas jurídicas,RIP; PDI; RSD; RLE,10

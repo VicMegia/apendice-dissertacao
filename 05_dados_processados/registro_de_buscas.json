@@ -1,0 +1,1713 @@
+[
+ {
+  "codigo": "LEX-01",
+  "rotulo": "indígena e flexões",
+  "expressao": "ind[ií]gena",
+  "finalidade": "triagem: identificar páginas com matéria indígena",
+  "ocorrencias": {
+   "I": 125,
+   "II": 236,
+   "III": 437,
+   "IV": 80
+  },
+  "paginas": {
+   "I": 55,
+   "II": 97,
+   "III": 101,
+   "IV": 19
+  },
+  "total_ocorrencias": 878,
+  "total_paginas": 272,
+  "primeiras_paginas": {
+   "I": [
+    39,
+    45,
+    94,
+    201,
+    203
+   ],
+   "II": [
+    8,
+    11,
+    12,
+    14,
+    15
+   ],
+   "III": [
+    56,
+    60,
+    61,
+    62,
+    63
+   ],
+   "IV": [
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  }
+ },
+ {
+  "codigo": "LEX-02",
+  "rotulo": "pueblos indígenas",
+  "expressao": "pueblos?\\s+ind[ií]gena",
+  "finalidade": "triagem: uso do termo povo aplicado aos indígenas",
+  "ocorrencias": {
+   "I": 63,
+   "II": 74,
+   "III": 208,
+   "IV": 18
+  },
+  "paginas": {
+   "I": 32,
+   "II": 38,
+   "III": 77,
+   "IV": 14
+  },
+  "total_ocorrencias": 363,
+  "total_paginas": 161,
+  "primeiras_paginas": {
+   "I": [
+    201,
+    203,
+    207,
+    251,
+    257
+   ],
+   "II": [
+    8,
+    11,
+    12,
+    14,
+    15
+   ],
+   "III": [
+    56,
+    60,
+    61,
+    63,
+    64
+   ],
+   "IV": [
+    70,
+    72,
+    73,
+    75,
+    84
+   ]
+  }
+ },
+ {
+  "codigo": "LEX-03",
+  "rotulo": "hábitat",
+  "expressao": "h[áa]bitat",
+  "finalidade": "triagem: termo que substituiu território",
+  "ocorrencias": {
+   "I": 0,
+   "II": 8,
+   "III": 43,
+   "IV": 1
+  },
+  "paginas": {
+   "I": 0,
+   "II": 6,
+   "III": 23,
+   "IV": 1
+  },
+  "total_ocorrencias": 52,
+  "total_paginas": 30,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    77,
+    79,
+    82,
+    91,
+    322
+   ],
+   "III": [
+    286,
+    289,
+    290,
+    291,
+    295
+   ],
+   "IV": [
+    100
+   ]
+  }
+ },
+ {
+  "codigo": "LEX-04",
+  "rotulo": "aborigen / étnico",
+  "expressao": "abor[ií]gen|[ée]tnic",
+  "finalidade": "triagem: designações alternativas",
+  "ocorrencias": {
+   "I": 22,
+   "II": 27,
+   "III": 6,
+   "IV": 2
+  },
+  "paginas": {
+   "I": 11,
+   "II": 18,
+   "III": 5,
+   "IV": 2
+  },
+  "total_ocorrencias": 57,
+  "total_paginas": 36,
+  "primeiras_paginas": {
+   "I": [
+    263,
+    872,
+    932,
+    937,
+    938
+   ],
+   "II": [
+    13,
+    74,
+    89,
+    90,
+    91
+   ],
+   "III": [
+    285,
+    287,
+    293,
+    474,
+    952
+   ],
+   "IV": [
+    90,
+    91
+   ]
+  }
+ },
+ {
+  "codigo": "LEX-05",
+  "rotulo": "lenguas / idiomas indígenas",
+  "expressao": "(?:lenguas?|idiomas?)\\s+(?:ind[ií]gena|abor[ií]gen)",
+  "finalidade": "triagem: dispositivo linguístico",
+  "ocorrencias": {
+   "I": 0,
+   "II": 28,
+   "III": 7,
+   "IV": 8
+  },
+  "paginas": {
+   "I": 0,
+   "II": 15,
+   "III": 5,
+   "IV": 3
+  },
+  "total_ocorrencias": 43,
+  "total_paginas": 23,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    8,
+    11,
+    89,
+    120,
+    121
+   ],
+   "III": [
+    66,
+    872,
+    873,
+    874,
+    982
+   ],
+   "IV": [
+    71,
+    72,
+    74
+   ]
+  }
+ },
+ {
+  "codigo": "LEX-06",
+  "rotulo": "derechos originarios",
+  "expressao": "derechos?\\s+originari",
+  "finalidade": "triagem: fundamento do direito territorial",
+  "ocorrencias": {
+   "I": 0,
+   "II": 2,
+   "III": 12,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 2,
+   "III": 11,
+   "IV": 0
+  },
+  "total_ocorrencias": 14,
+  "total_paginas": 13,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    89,
+    237
+   ],
+   "III": [
+    60,
+    61,
+    62,
+    72,
+    286
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "LEX-07",
+  "rotulo": "demarcación",
+  "expressao": "demarcaci",
+  "finalidade": "triagem: procedimento territorial",
+  "ocorrencias": {
+   "I": 0,
+   "II": 1,
+   "III": 5,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 4,
+   "IV": 0
+  },
+  "total_ocorrencias": 6,
+  "total_paginas": 5,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    252
+   ],
+   "III": [
+    812,
+    817,
+    983,
+    988
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "LEX-08",
+  "rotulo": "resguardo / comunidades ind.",
+  "expressao": "resguardo|comunidades?\\s+ind[ií]gena",
+  "finalidade": "triagem: sujeito coletivo",
+  "ocorrencias": {
+   "I": 7,
+   "II": 29,
+   "III": 87,
+   "IV": 10
+  },
+  "paginas": {
+   "I": 4,
+   "II": 23,
+   "III": 43,
+   "IV": 6
+  },
+  "total_ocorrencias": 133,
+  "total_paginas": 76,
+  "primeiras_paginas": {
+   "I": [
+    204,
+    269,
+    425,
+    864
+   ],
+   "II": [
+    84,
+    88,
+    89,
+    288,
+    289
+   ],
+   "III": [
+    60,
+    61,
+    62,
+    63,
+    69
+   ],
+   "IV": [
+    29,
+    71,
+    72,
+    120,
+    148
+   ]
+  }
+ },
+ {
+  "codigo": "LEX-09",
+  "rotulo": "pueblo (isolado) — EXCLUÍDO",
+  "expressao": "\\bpueblos?\\b",
+  "finalidade": "excluído do léxico por polissemia; contagem registrada para justificar a exclusão",
+  "ocorrencias": {
+   "I": 1007,
+   "II": 548,
+   "III": 666,
+   "IV": 252
+  },
+  "paginas": {
+   "I": 378,
+   "II": 253,
+   "III": 258,
+   "IV": 137
+  },
+  "total_ocorrencias": 2473,
+  "total_paginas": 1026,
+  "primeiras_paginas": {
+   "I": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "II": [
+    8,
+    9,
+    11,
+    12,
+    13
+   ],
+   "III": [
+    3,
+    55,
+    56,
+    59,
+    60
+   ],
+   "IV": [
+    5,
+    7,
+    50,
+    56,
+    57
+   ]
+  }
+ },
+ {
+  "codigo": "ORG-01",
+  "rotulo": "CONIVE",
+  "expressao": "CONIVE|Consejo\\s+Nacional\\s+Indio",
+  "finalidade": "atuação organizacional direta perante a ANC",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 0,
+  "total_paginas": 0,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-02",
+  "rotulo": "Conibe (grafia incorreta)",
+  "expressao": "\\bConibe\\b",
+  "finalidade": "verificação da única ocorrência aproximada de CONIVE",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 1,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 1,
+   "IV": 0
+  },
+  "total_ocorrencias": 1,
+  "total_paginas": 1,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [
+    64
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-03",
+  "rotulo": "FIB / Federación Indígena",
+  "expressao": "Federaci[óo]n\\s+Ind[ií]gena",
+  "finalidade": "organização convocante do Congresso de março",
+  "ocorrencias": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 1,
+  "total_paginas": 1,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    88
+   ],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-04",
+  "rotulo": "ORPIA",
+  "expressao": "ORPIA|Organizaci[óo]n\\s+Regional\\s+de\\s+Pueblos",
+  "finalidade": "organização convocante",
+  "ocorrencias": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 1,
+  "total_paginas": 1,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    88
+   ],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-05",
+  "rotulo": "KUYUJANI",
+  "expressao": "KUYUJANI",
+  "finalidade": "organização convocante",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 0,
+  "total_paginas": 0,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-06",
+  "rotulo": "COICA",
+  "expressao": "COICA|Coordinadora\\s+Ind[ií]gena\\s+de\\s+la\\s+Cuenca",
+  "finalidade": "remetente citado no relatório da comissão",
+  "ocorrencias": {
+   "I": 0,
+   "II": 2,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 2,
+  "total_paginas": 1,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    88
+   ],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-07",
+  "rotulo": "Rigoberta Menchú",
+  "expressao": "Rigoberta\\s+Mench[úu]",
+  "finalidade": "remetente citado no relatório da comissão",
+  "ocorrencias": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 1,
+  "total_paginas": 1,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    88
+   ],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ORG-08",
+  "rotulo": "Convenio 169 / OIT",
+  "expressao": "Convenio\\s*(?:n[°º.]?\\s*)?169|OIT\\b|Organizaci[óo]n\\s+Internacional\\s+del\\s+Trabajo",
+  "finalidade": "difusão de norma internacional",
+  "ocorrencias": {
+   "I": 6,
+   "II": 5,
+   "III": 14,
+   "IV": 6
+  },
+  "paginas": {
+   "I": 4,
+   "II": 3,
+   "III": 7,
+   "IV": 6
+  },
+  "total_ocorrencias": 31,
+  "total_paginas": 20,
+  "primeiras_paginas": {
+   "I": [
+    265,
+    555,
+    660,
+    910
+   ],
+   "II": [
+    92,
+    839,
+    950
+   ],
+   "III": [
+    72,
+    75,
+    296,
+    541,
+    835
+   ],
+   "IV": [
+    70,
+    555,
+    571,
+    572,
+    574
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-01",
+  "rotulo": "Pocaterra",
+  "expressao": "POCATERRA",
+  "finalidade": "representante indígena, região ocidental",
+  "ocorrencias": {
+   "I": 59,
+   "II": 25,
+   "III": 22,
+   "IV": 37
+  },
+  "paginas": {
+   "I": 48,
+   "II": 16,
+   "III": 13,
+   "IV": 31
+  },
+  "total_ocorrencias": 143,
+  "total_paginas": 108,
+  "primeiras_paginas": {
+   "I": [
+    8,
+    10,
+    18,
+    45,
+    46
+   ],
+   "II": [
+    2,
+    15,
+    56,
+    87,
+    88
+   ],
+   "III": [
+    71,
+    75,
+    77,
+    298,
+    469
+   ],
+   "IV": [
+    71,
+    72,
+    73,
+    114,
+    120
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-02",
+  "rotulo": "Guevara",
+  "expressao": "GUEVARA",
+  "finalidade": "representante indígena, região sul",
+  "ocorrencias": {
+   "I": 58,
+   "II": 9,
+   "III": 11,
+   "IV": 28
+  },
+  "paginas": {
+   "I": 49,
+   "II": 8,
+   "III": 7,
+   "IV": 28
+  },
+  "total_ocorrencias": 106,
+  "total_paginas": 92,
+  "primeiras_paginas": {
+   "I": [
+    12,
+    45,
+    47,
+    48,
+    190
+   ],
+   "II": [
+    2,
+    56,
+    88,
+    236,
+    237
+   ],
+   "III": [
+    64,
+    65,
+    320,
+    810,
+    983
+   ],
+   "IV": [
+    114,
+    120,
+    122,
+    128,
+    131
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-03",
+  "rotulo": "González (José Luis)",
+  "expressao": "GONZ[ÁA]LEZ\\s*\\(JOS[ÉE]\\s+LUIS",
+  "finalidade": "representante indígena, região oriental",
+  "ocorrencias": {
+   "I": 1,
+   "II": 2,
+   "III": 2,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 1,
+   "II": 2,
+   "III": 2,
+   "IV": 0
+  },
+  "total_ocorrencias": 5,
+  "total_paginas": 5,
+  "primeiras_paginas": {
+   "I": [
+    263
+   ],
+   "II": [
+    239,
+    292
+   ],
+   "III": [
+    66,
+    476
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ATO-04",
+  "rotulo": "Uriana",
+  "expressao": "URIANA",
+  "finalidade": "constituinte indígena eleita fora dos três assentos",
+  "ocorrencias": {
+   "I": 33,
+   "II": 15,
+   "III": 20,
+   "IV": 34
+  },
+  "paginas": {
+   "I": 29,
+   "II": 12,
+   "III": 11,
+   "IV": 30
+  },
+  "total_ocorrencias": 102,
+  "total_paginas": 82,
+  "primeiras_paginas": {
+   "I": [
+    18,
+    45,
+    47,
+    266,
+    335
+   ],
+   "II": [
+    1,
+    80,
+    85,
+    88,
+    234
+   ],
+   "III": [
+    79,
+    80,
+    604,
+    634,
+    635
+   ],
+   "IV": [
+    29,
+    36,
+    71,
+    72,
+    74
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-05",
+  "rotulo": "Guarulla",
+  "expressao": "GUARULLA",
+  "finalidade": "aliado, experiência regional amazônica",
+  "ocorrencias": {
+   "I": 49,
+   "II": 55,
+   "III": 5,
+   "IV": 32
+  },
+  "paginas": {
+   "I": 38,
+   "II": 33,
+   "III": 3,
+   "IV": 28
+  },
+  "total_ocorrencias": 141,
+  "total_paginas": 102,
+  "primeiras_paginas": {
+   "I": [
+    44,
+    47,
+    172,
+    240,
+    351
+   ],
+   "II": [
+    2,
+    44,
+    88,
+    180,
+    185
+   ],
+   "III": [
+    792,
+    810,
+    983
+   ],
+   "IV": [
+    53,
+    73,
+    114,
+    119,
+    123
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-06",
+  "rotulo": "Visconti",
+  "expressao": "VISCONTI",
+  "finalidade": "opositor principal",
+  "ocorrencias": {
+   "I": 157,
+   "II": 75,
+   "III": 264,
+   "IV": 195
+  },
+  "paginas": {
+   "I": 91,
+   "II": 47,
+   "III": 111,
+   "IV": 86
+  },
+  "total_ocorrencias": 691,
+  "total_paginas": 335,
+  "primeiras_paginas": {
+   "I": [
+    12,
+    44,
+    47,
+    48,
+    88
+   ],
+   "II": [
+    2,
+    29,
+    92,
+    97,
+    124
+   ],
+   "III": [
+    8,
+    12,
+    51,
+    52,
+    61
+   ],
+   "IV": [
+    13,
+    14,
+    16,
+    17,
+    18
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-07",
+  "rotulo": "Olavarría",
+  "expressao": "OLAVARR[ÍI]A",
+  "finalidade": "opositor principal",
+  "ocorrencias": {
+   "I": 245,
+   "II": 279,
+   "III": 379,
+   "IV": 70
+  },
+  "paginas": {
+   "I": 136,
+   "II": 137,
+   "III": 165,
+   "IV": 40
+  },
+  "total_ocorrencias": 973,
+  "total_paginas": 478,
+  "primeiras_paginas": {
+   "I": [
+    9,
+    10,
+    11,
+    12,
+    44
+   ],
+   "II": [
+    2,
+    5,
+    30,
+    93,
+    119
+   ],
+   "III": [
+    6,
+    7,
+    10,
+    11,
+    13
+   ],
+   "IV": [
+    25,
+    52,
+    53,
+    56,
+    57
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-08",
+  "rotulo": "Istúriz",
+  "expressao": "IST[ÚU]RIZ",
+  "finalidade": "mediador, coordenador da comissão mista",
+  "ocorrencias": {
+   "I": 245,
+   "II": 145,
+   "III": 173,
+   "IV": 164
+  },
+  "paginas": {
+   "I": 159,
+   "II": 93,
+   "III": 91,
+   "IV": 110
+  },
+  "total_ocorrencias": 727,
+  "total_paginas": 453,
+  "primeiras_paginas": {
+   "I": [
+    2,
+    3,
+    10,
+    44,
+    45
+   ],
+   "II": [
+    44,
+    77,
+    80,
+    87,
+    135
+   ],
+   "III": [
+    18,
+    21,
+    56,
+    70,
+    78
+   ],
+   "IV": [
+    17,
+    22,
+    23,
+    28,
+    32
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-09",
+  "rotulo": "Isaías Rodríguez",
+  "expressao": "RODR[ÍI]GUEZ\\s+D[ÍI]AZ|RODR[ÍI]GUEZ\\s*\\(ISA[ÍI]AS",
+  "finalidade": "decisor que registrou a transmissão do repertório comparado",
+  "ocorrencias": {
+   "I": 28,
+   "II": 28,
+   "III": 31,
+   "IV": 35
+  },
+  "paginas": {
+   "I": 28,
+   "II": 28,
+   "III": 31,
+   "IV": 32
+  },
+  "total_ocorrencias": 122,
+  "total_paginas": 119,
+  "primeiras_paginas": {
+   "I": [
+    3,
+    43,
+    50,
+    64,
+    212
+   ],
+   "II": [
+    1,
+    7,
+    28,
+    118,
+    130
+   ],
+   "III": [
+    1,
+    32,
+    97,
+    98,
+    136
+   ],
+   "IV": [
+    1,
+    47,
+    93,
+    113,
+    115
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-10",
+  "rotulo": "Ricardo Combellas",
+  "expressao": "Ricardo\\s+Combellas|COMBELLAS",
+  "finalidade": "autor da emenda de fronteiras",
+  "ocorrencias": {
+   "I": 136,
+   "II": 99,
+   "III": 218,
+   "IV": 32
+  },
+  "paginas": {
+   "I": 92,
+   "II": 64,
+   "III": 105,
+   "IV": 25
+  },
+  "total_ocorrencias": 485,
+  "total_paginas": 286,
+  "primeiras_paginas": {
+   "I": [
+    44,
+    47,
+    57,
+    58,
+    63
+   ],
+   "II": [
+    2,
+    16,
+    18,
+    22,
+    31
+   ],
+   "III": [
+    16,
+    18,
+    21,
+    23,
+    24
+   ],
+   "IV": [
+    6,
+    104,
+    110,
+    114,
+    117
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-11",
+  "rotulo": "Adán Chávez",
+  "expressao": "CH[ÁA]VEZ\\s+FR[ÍI]AS\\s*\\(AD[ÁA]N|Ad[áa]n\\s+Ch[áa]vez",
+  "finalidade": "declarou a origem externa da proposta transitória",
+  "ocorrencias": {
+   "I": 44,
+   "II": 6,
+   "III": 4,
+   "IV": 38
+  },
+  "paginas": {
+   "I": 39,
+   "II": 5,
+   "III": 3,
+   "IV": 35
+  },
+  "total_ocorrencias": 92,
+  "total_paginas": 82,
+  "primeiras_paginas": {
+   "I": [
+    45,
+    47,
+    116,
+    121,
+    128
+   ],
+   "II": [
+    1,
+    74,
+    102,
+    646,
+    750
+   ],
+   "III": [
+    293,
+    810,
+    957
+   ],
+   "IV": [
+    71,
+    83,
+    85,
+    114,
+    119
+   ]
+  }
+ },
+ {
+  "codigo": "ATO-12",
+  "rotulo": "Luis Bello (assessor)",
+  "expressao": "Luis\\s+(?:Jes[úu]s\\s+)?Bello",
+  "finalidade": "assessor dos povos indígenas, presente nos dois espaços técnicos",
+  "ocorrencias": {
+   "I": 0,
+   "II": 1,
+   "III": 1,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 1,
+   "IV": 0
+  },
+  "total_ocorrencias": 2,
+  "total_paginas": 2,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    88
+   ],
+   "III": [
+    285
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-01",
+  "rotulo": "criação da comissão indígena",
+  "expressao": "Creaci[óo]n\\s+de\\s+la\\s+Comisi[óo]n\\s+de\\s+los\\s+Derechos\\s+de\\s+los\\s+Pueblos\\s+Ind[ií]genas",
+  "finalidade": "proposta de Pocaterra, 7 ago.",
+  "ocorrencias": {
+   "I": 4,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 4,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 4,
+  "total_paginas": 4,
+  "primeiras_paginas": {
+   "I": [
+    259,
+    271,
+    275,
+    757
+   ],
+   "II": [],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-02",
+  "rotulo": "aprovada por unanimidade",
+  "expressao": "Aprobada\\s+por\\s+unanimidad",
+  "finalidade": "forma de aprovação",
+  "ocorrencias": {
+   "I": 8,
+   "II": 2,
+   "III": 0,
+   "IV": 1
+  },
+  "paginas": {
+   "I": 8,
+   "II": 2,
+   "III": 0,
+   "IV": 1
+  },
+  "total_ocorrencias": 11,
+  "total_paginas": 11,
+  "primeiras_paginas": {
+   "I": [
+    10,
+    199,
+    215,
+    239,
+    275
+   ],
+   "II": [
+    482,
+    806
+   ],
+   "III": [],
+   "IV": [
+    288
+   ]
+  }
+ },
+ {
+  "codigo": "EPI-03",
+  "rotulo": "constituciones americanas",
+  "expressao": "constituciones\\s+americanas",
+  "finalidade": "transmissão do repertório comparado",
+  "ocorrencias": {
+   "I": 1,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 1,
+   "II": 1,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 2,
+  "total_paginas": 2,
+  "primeiras_paginas": {
+   "I": [
+    927
+   ],
+   "II": [
+    241
+   ],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-04",
+  "rotulo": "comissão mista",
+  "expressao": "comisi[óo]n\\s+mixta",
+  "finalidade": "foro de negociação sobre povo e território",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 2,
+   "IV": 1
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 2,
+   "IV": 1
+  },
+  "total_ocorrencias": 3,
+  "total_paginas": 3,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [
+    284,
+    286
+   ],
+   "IV": [
+    487
+   ]
+  }
+ },
+ {
+  "codigo": "EPI-05",
+  "rotulo": "verificación nominal",
+  "expressao": "verificaci[óo]n\\s+nominal",
+  "finalidade": "pedido de votação nominal",
+  "ocorrencias": {
+   "I": 0,
+   "II": 2,
+   "III": 2,
+   "IV": 1
+  },
+  "paginas": {
+   "I": 0,
+   "II": 2,
+   "III": 1,
+   "IV": 1
+  },
+  "total_ocorrencias": 5,
+  "total_paginas": 4,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    197,
+    199
+   ],
+   "III": [
+    76
+   ],
+   "IV": [
+    509
+   ]
+  }
+ },
+ {
+  "codigo": "EPI-06",
+  "rotulo": "voto salvado",
+  "expressao": "voto\\s+salvado|votos\\s+salvados",
+  "finalidade": "registro de discordância",
+  "ocorrencias": {
+   "I": 35,
+   "II": 36,
+   "III": 48,
+   "IV": 24
+  },
+  "paginas": {
+   "I": 27,
+   "II": 16,
+   "III": 25,
+   "IV": 15
+  },
+  "total_ocorrencias": 143,
+  "total_paginas": 83,
+  "primeiras_paginas": {
+   "I": [
+    110,
+    191,
+    230,
+    308,
+    327
+   ],
+   "II": [
+    138,
+    139,
+    255,
+    303,
+    405
+   ],
+   "III": [
+    61,
+    231,
+    248,
+    298,
+    299
+   ],
+   "IV": [
+    45,
+    116,
+    117,
+    118,
+    195
+   ]
+  }
+ },
+ {
+  "codigo": "EPI-07",
+  "rotulo": "medicina tradicional",
+  "expressao": "medicina\\s+tradicional",
+  "finalidade": "art. 122",
+  "ocorrencias": {
+   "I": 0,
+   "II": 1,
+   "III": 4,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 1,
+   "III": 3,
+   "IV": 0
+  },
+  "total_ocorrencias": 5,
+  "total_paginas": 4,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    16
+   ],
+   "III": [
+    287,
+    987,
+    989
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-08",
+  "rotulo": "propiedad intelectual",
+  "expressao": "propiedad\\s+intelectual",
+  "finalidade": "art. 124",
+  "ocorrencias": {
+   "I": 0,
+   "II": 9,
+   "III": 12,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 5,
+   "III": 8,
+   "IV": 0
+  },
+  "total_ocorrencias": 21,
+  "total_paginas": 13,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [
+    90,
+    951,
+    954,
+    955,
+    962
+   ],
+   "III": [
+    50,
+    182,
+    196,
+    287,
+    943
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-09",
+  "rotulo": "jurisdicción especial",
+  "expressao": "jurisdicci[óo]n\\s+especial",
+  "finalidade": "art. 260",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 8,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 8,
+   "IV": 0
+  },
+  "total_ocorrencias": 8,
+  "total_paginas": 8,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [
+    468,
+    478,
+    480,
+    496,
+    980
+   ],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-10",
+  "rotulo": "regiones autónomas",
+  "expressao": "regiones\\s+aut[óo]nomas",
+  "finalidade": "demanda derrotada",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 0,
+  "total_paginas": 0,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-11",
+  "rotulo": "consentimiento",
+  "expressao": "consentimiento",
+  "finalidade": "demanda derrotada; art. 120 ficou em consulta",
+  "ocorrencias": {
+   "I": 1,
+   "II": 33,
+   "III": 0,
+   "IV": 1
+  },
+  "paginas": {
+   "I": 1,
+   "II": 12,
+   "III": 0,
+   "IV": 1
+  },
+  "total_ocorrencias": 35,
+  "total_paginas": 14,
+  "primeiras_paginas": {
+   "I": [
+    799
+   ],
+   "II": [
+    89,
+    90,
+    290,
+    556,
+    557
+   ],
+   "III": [],
+   "IV": [
+    100
+   ]
+  }
+ },
+ {
+  "codigo": "EPI-12",
+  "rotulo": "circuitos especiales",
+  "expressao": "circuitos\\s+especiales",
+  "finalidade": "representação política",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 0,
+  "total_paginas": 0,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "ATO-13",
+  "rotulo": "Bello — todas as ocorrências",
+  "expressao": "\\bBello\\b",
+  "finalidade": "controle: a maioria das ocorrências é de homônimos (taquígrafa e universidade)",
+  "ocorrencias": {
+   "I": 15,
+   "II": 19,
+   "III": 12,
+   "IV": 2
+  },
+  "paginas": {
+   "I": 15,
+   "II": 18,
+   "III": 12,
+   "IV": 2
+  },
+  "total_ocorrencias": 48,
+  "total_paginas": 47,
+  "primeiras_paginas": {
+   "I": [
+    29,
+    167,
+    374,
+    469,
+    545
+   ],
+   "II": [
+    12,
+    22,
+    25,
+    62,
+    88
+   ],
+   "III": [
+    167,
+    270,
+    285,
+    320,
+    346
+   ],
+   "IV": [
+    92,
+    142
+   ]
+  }
+ },
+ {
+  "codigo": "EPI-14",
+  "rotulo": "autonomía regional",
+  "expressao": "regi[óo]n(?:es)?\\s+aut[óo]noma|autonom[íi]a\\s+regional",
+  "finalidade": "demanda central de março: verificação de ausência total",
+  "ocorrencias": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "paginas": {
+   "I": 0,
+   "II": 0,
+   "III": 0,
+   "IV": 0
+  },
+  "total_ocorrencias": 0,
+  "total_paginas": 0,
+  "primeiras_paginas": {
+   "I": [],
+   "II": [],
+   "III": [],
+   "IV": []
+  }
+ },
+ {
+  "codigo": "EPI-15",
+  "rotulo": "seguridad de fronteras",
+  "expressao": "seguridad\\s+de\\s+(?:las\\s+)?fronteras|zonas?\\s+fronteriza",
+  "finalidade": "emenda do art. 327",
+  "ocorrencias": {
+   "I": 2,
+   "II": 23,
+   "III": 2,
+   "IV": 4
+  },
+  "paginas": {
+   "I": 2,
+   "II": 17,
+   "III": 2,
+   "IV": 2
+  },
+  "total_ocorrencias": 31,
+  "total_paginas": 23,
+  "primeiras_paginas": {
+   "I": [
+    251,
+    304
+   ],
+   "II": [
+    64,
+    93,
+    318,
+    323,
+    325
+   ],
+   "III": [
+    784,
+    791
+   ],
+   "IV": [
+    540,
+    542
+   ]
+  }
+ }
+]
