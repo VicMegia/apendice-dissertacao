@@ -43,7 +43,7 @@ O relato de Bello (2005, p. 62-64) sobre a proposta indígena de setembro não f
 
 ## Actas completas
 
-Os quatro volumes do diário de debates da Assembleia, na íntegra: 3.635 páginas. Os volumes I, II e III estão divididos em duas partes. O número de cada página no leitor de PDF é o mesmo utilizado nas citações da dissertação.
+Os quatro volumes do diário de debates da Assembleia, na íntegra: 3.635 páginas. Os volumes I, II e III estão divididos em duas partes. O nome de cada arquivo indica as páginas que ele contém, com a numeração utilizada nas citações da dissertação. No navegador, a contagem da segunda parte recomeça em 1: para obter a página citada, some 486 (volume I), 496 (volume II) ou 529 (volume III).
 
 | Volume | Sessões | Páginas | Arquivos |
 |---|---|---|---|
