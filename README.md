@@ -7,7 +7,7 @@ Material de apoio da dissertação de mestrado de **Victor Gabriel da Silva Sant
 - `index.html`: página web com a descrição e o código dos programas, os dados, os anexos e as fontes.
 - `codigo/`: os programas em arquivos separados.
 - `05_dados_processados/` e `07_tabelas/`: codificação do CSSM, registro das buscas e resultados.
-- `anexos/`: seleção de páginas das fontes primárias (cinco PDFs).
+- `anexos/`: seleção de páginas das fontes primárias (seis PDFs).
 - `anexos/actas_completas/`: os quatro volumes das Actas da Assembleia, na íntegra.
 
 Todos os programas em Python usam apenas a biblioteca padrão.
@@ -33,12 +33,14 @@ Seleção de páginas das fontes primárias citadas na dissertação, em espanho
 | [`03_actas_vol2_informe_e_linguas.pdf`](anexos/03_actas_vol2_informe_e_linguas.pdf) | **Apresentação do informe e línguas indígenas**<br>p. 87-92: exposição de Pocaterra em 18 de outubro<br>p. 228-242: debate e votação do uso oficial das línguas | ANC (1999b), v. II | Anexo B (p. 241-242) |
 | [`04_actas_vol3_negociacoes_e_votacoes.pdf`](anexos/04_actas_vol3_negociacoes_e_votacoes.pdf) | **Negociações e votações em plenário**<br>p. 60-74: território, soberania e pedido de adiamento<br>p. 284-286: relato de Istúriz sobre a comissão mista<br>p. 289-291: redação sobre o hábitat indígena<br>p. 298-299: intervenção de Pocaterra em 3 de novembro<br>p. 468-469: acordo sobre hábitat e justiça indígena<br>p. 476-477: intervenção de José Luis González<br>p. 791-792 e 796-797: hábitat nas fronteiras, emenda e votação<br>p. 872-874: segunda discussão sobre as línguas<br>p. 987-989: saúde e medicina tradicional | ANC (1999c), v. III | Anexo C (p. 284-286) e Anexo D (p. 796-797) |
 | [`05_actas_vol4_regras_eleitorais.pdf`](anexos/05_actas_vol4_regras_eleitorais.pdf) | **Representação política e regras eleitorais**<br>p. 70-75: regras de representação e exigência linguística | ANC (1999d), v. IV | Anexo E (p. 70-71) |
+| [`06_conive_1999_congresso_extraordinario_convocacao.pdf`](anexos/06_conive_1999_congresso_extraordinario_convocacao.pdf) | **Convocação do Congresso Extraordinário dos Povos Indígenas**<br>documento completo, com os sete pontos propostos (pauta de março, y) | CONIVE (1999) | — |
 
 O relato de Bello (2005, p. 62-64) sobre a proposta indígena de setembro não foi reproduzido aqui; pode ser lido na edição que a IWGIA mantém em acesso público: [Bello (2005)](https://www.iwgia.org/en/documents-and-publications/documents/74-iwgia-derechos-de-los-pueblos-indigenas-en-el-nuevo-ordenamiento-juridico-venezolano-2005-es/file.html).
 
 **Fontes**
 
 - ANC — ASAMBLEA NACIONAL CONSTITUYENTE. Gaceta Constituyente (Diario de Debates). Caracas: Imprenta del Congreso de la República, 1999a-1999d. 4 v.
+- CONIVE — CONSEJO NACIONAL INDIO DE VENEZUELA et al. Congreso Extraordinario de los Pueblos Indígenas de Venezuela: hacia la Asamblea Nacional Constituyente. Ciudad Bolívar, 1999. Documento de convocação. Cópia da página abyayala.nativeweb.org/venezuela/conive1.html, salva em 3 dez. 2025.
 - BELLO, Luis Jesús. Derechos de los pueblos indígenas en el nuevo ordenamiento jurídico venezolano. Copenhague: IWGIA, 2005.
 
 ## Actas completas
@@ -54,7 +56,7 @@ Os quatro volumes do diário de debates da Assembleia, na íntegra: 3.635 págin
 
 ## Demais fontes primárias
 
-- [CONIVE. Congreso Extraordinario de los Pueblos Indígenas de Venezuela: hacia la Asamblea Nacional Constituyente (1999)](http://abyayala.nativeweb.org/venezuela/conive1.html). Documento de convocação do Congresso de março; é a pauta indígena (y) da codificação.
+- [CONIVE. Congreso Extraordinario de los Pueblos Indígenas de Venezuela: hacia la Asamblea Nacional Constituyente (1999)](http://abyayala.nativeweb.org/venezuela/conive1.html). Documento de convocação do Congresso de março; é a pauta indígena (y) da codificação. Reproduzido na pasta `anexos/`.
 - [Consejo Nacional Indígena de Venezuela. Comunicado de 19 de julho de 1999](https://es.amazonwatch.org/news/1999/0719-indigenous-leaders-elect-three-representatives-to-historical-process). Eleição dos três representantes indígenas e compromisso com o plano aprovado em março.
 - [Bello (2005), livro completo](https://watanibasocioambiental.org/wp-content/uploads/2022/01/IWGIA-Derechos-de-los-Pueblos-Indigenas-en-el-nuevo-ordenamiento-juridico-venezolano-2005-ES-1.pdf). Resume as conclusões do Congresso de março (p. 52-56), relata a proposta indígena de setembro (p. 62-64) e reproduz o informe da comissão (p. 432-439).
 - [Chávez Frías. Ideas fundamentales para la Constitución Bolivariana de la V República (1999)](https://urru.org/videosbolibananos/VB_1999/19990805_Propuesta_Constitucion_Chavez.pdf). Proposta presidencial de 5 de agosto (T0).
